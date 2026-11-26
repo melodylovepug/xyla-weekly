@@ -1,0 +1,1214 @@
+{
+ "id": "research-12-24",
+ "kind": "research",
+ "version": "2026-11-26",
+ "emoji": "🔬",
+ "enOnly": true,
+ "recordDate": "Nov 26, 2026",
+ "page": {
+  "t": "Page",
+  "title": "Xyla’s second year: an evidence-based development plan (12–24 months)",
+  "summary": "What research says actually matters long term for body and brain between 1 and 2, how strong each piece of evidence is, what is hype, and a practical plan for Xyla, now 13 months.",
+  "width": "column",
+  "children": [
+   {
+    "t": "TableOfContents",
+    "items": [
+     {
+      "label": "Bottom line",
+      "id": "bottom"
+     },
+     {
+      "label": "How the evidence was rated",
+      "id": "rating"
+     },
+     {
+      "label": "What drives long-term outcomes",
+      "id": "drivers"
+     },
+     {
+      "label": "Each area in detail",
+      "id": "detail"
+     },
+     {
+      "label": "Overhyped vs under-rated",
+      "id": "hype"
+     },
+     {
+      "label": "Language and colors: does it matter now?",
+      "id": "colors"
+     },
+     {
+      "label": "Body and movement",
+      "id": "motor"
+     },
+     {
+      "label": "Feelings and social life",
+      "id": "social"
+     },
+     {
+      "label": "The plan, stage by stage",
+      "id": "plan"
+     },
+     {
+      "label": "A simple daily rhythm",
+      "id": "rhythm"
+     },
+     {
+      "label": "Sources",
+      "id": "sources"
+     }
+    ]
+   },
+   {
+    "t": "Section",
+    "heading": "Bottom line",
+    "id": "bottom",
+    "children": [
+     {
+      "t": "Callout",
+      "lead": "The short version",
+      "children": [
+       "The things with the strongest long-term evidence are ordinary: warm back-and-forth interaction, sharing books, lots of moving, enough sleep, enough iron, little or no screen time, and a parent who is not running on empty. Products and drills marketed as “brain-building” have mostly failed when tested."
+      ]
+     },
+     {
+      "t": "BulletList",
+      "items": [
+       "Back-and-forth matters more than word count. Conversational turns at 18–24 months predicted IQ and vocabulary 10 years later better than how many words adults spoke.",
+       "Pausing pressure to talk is fine, but keep talking with her. Gestures and pointing are the road to words, and walking itself is linked to a jump in language.",
+       "Colors are learned slowly by every child: understanding around 19 months, reliable naming around 3. Drilling them early has no known long-term benefit.",
+       "Bilingual Mandarin–English is no risk to language development. Count her words in both languages together. Claims that it makes children “smarter” are contested.",
+       "Her body is her strength right now: about 3 hours of varied movement a day, outdoors when possible, with some safe risk.",
+       "Tantrums starting is normal development, not a problem to fix. Name the feeling, stay calm, keep limits.",
+       "Watch for loss of any skill, no pointing, or not understanding simple words. Late talking alone is common and usually resolves."
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Section",
+    "heading": "How the evidence was rated",
+    "id": "rating",
+    "children": [
+     {
+      "t": "Table",
+      "columns": [
+       "Rating",
+       "What it means here"
+      ],
+      "rows": [
+       [
+        "Strong",
+        "Several meta-analyses, randomized trials or large long-term cohorts agree, and the findings have replicated"
+       ],
+       [
+        "Moderate",
+        "Consistent findings, but mostly correlational, smaller samples, or few trials"
+       ],
+       [
+        "Weak",
+        "A few small studies, mixed results, or theory without good tests"
+       ],
+       [
+        "Contested",
+        "Good researchers disagree, or early findings shrank once bias was corrected"
+       ]
+      ]
+     },
+     {
+      "t": "Text",
+      "children": [
+       "Two words used below: a meta-analysis pools many studies to get one overall answer, and a randomized trial (RCT) assigns children to groups by chance, which is the best way to show cause and effect. Most child development research is correlational: it shows two things go together, not that one causes the other. Families who talk more also differ in many other ways, including genes they pass on. Most samples are from Western, educated, mostly English-speaking families, so effect sizes may not transfer exactly to a bilingual Mandarin–English home."
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Section",
+    "heading": "What drives long-term outcomes",
+    "id": "drivers",
+    "children": [
+     {
+      "t": "Table",
+      "columns": [
+       "Factor",
+       "Evidence",
+       "What to do"
+      ],
+      "rows": [
+       [
+        "Responsive caregiving (你来我往)",
+        "Strong",
+        "Notice what she shows you, respond, wait for her turn"
+       ],
+       [
+        "Conversational turns over word count",
+        "Moderate",
+        "Fewer monologues, more back-and-forth, including gestures"
+       ],
+       [
+        "Sharing books",
+        "Strong (small effect)",
+        "Short, frequent, interactive reading; she points, you name"
+       ],
+       [
+        "Bilingual home",
+        "Strong: no harm",
+        "Rich Mandarin at home; English at daycare is enough"
+       ],
+       [
+        "Gestures and pointing",
+        "Strong as a predictor",
+        "Build on her pointing, signs and imitation"
+       ],
+       [
+        "Baby signs speeding up speech",
+        "Weak: not supported",
+        "Keep signs for fun and connection, not as a speech booster"
+       ],
+       [
+        "Movement, about 3 hours a day",
+        "Moderate",
+        "Walking, climbing, carrying, outdoor play"
+       ],
+       [
+        "Free play with light guidance",
+        "Moderate",
+        "Let her explore first; add a nudge, not a lesson"
+       ],
+       [
+        "Self-control in childhood",
+        "Strong long-term predictor",
+        "Waiting games, routines, calm limits; don’t expect much yet"
+       ],
+       [
+        "Sleep 11–14 hours",
+        "Moderate (expert consensus)",
+        "Same bedtime routine every night"
+       ],
+       [
+        "Iron",
+        "Strong",
+        "Iron-rich foods daily; milk no more than 2–3 cups"
+       ],
+       [
+        "DHA supplements",
+        "Weak: no clear benefit",
+        "Fish twice a week instead"
+       ],
+       [
+        "Screens",
+        "Moderate (harm with more use)",
+        "Video calls only; no background TV"
+       ],
+       [
+        "Parent wellbeing",
+        "Strong association",
+        "Protect your sleep and breaks; get help early if low"
+       ],
+       [
+        "Outdoor time and nature",
+        "Weak to moderate",
+        "Daily outside time, any weather"
+       ],
+       [
+        "Daycare quality",
+        "Moderate",
+        "Warm, stable caregivers matter more than curriculum"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Section",
+    "heading": "Each area in detail",
+    "id": "detail",
+    "children": [
+     {
+      "t": "Section",
+      "heading": "Responsive caregiving and attachment",
+      "collapsible": true,
+      "defaultOpen": true,
+      "children": [
+       {
+        "t": "Text",
+        "children": [
+         "Strong. A meta-analysis of 70 studies found that short programs teaching parents to notice and respond to a baby’s signals improved parent sensitivity and children’s attachment security. The bigger the change in sensitivity, the bigger the change in attachment, which points toward cause and effect. Interestingly, brief, focused programs worked better than long, intensive ones (“less is more”)."
+        ]
+       },
+       {
+        "t": "Text",
+        "children": [
+         "In practice this is Harvard’s “serve and return”: notice what she is focused on, respond to it, name it, take turns and wait, and let her end the game when she is done. Being imperfect is fine; repairing after a miss matters more than never missing."
+        ]
+       }
+      ]
+     },
+     {
+      "t": "Section",
+      "heading": "Talking: quantity vs quality",
+      "collapsible": true,
+      "children": [
+       {
+        "t": "Text",
+        "children": [
+         "Moderate. The famous “30 million word gap” (Hart and Risley, 42 families) did not replicate well: a 2019 re-examination found word counts did not line up neatly with income, and that counting only the main caregiver missed much of the talk children hear."
+        ]
+       },
+       {
+        "t": "Text",
+        "children": [
+         "What holds up better is the back-and-forth. In 146 children recorded at home, conversational turns at 18–24 months predicted IQ, verbal comprehension and vocabulary 10 years later, even after accounting for family background (turns explained 14–27% of the differences). Adult word counts mattered much less once background was accounted for. A brain-scan study of 36 children found turns, not words heard, linked to activity in language areas. A study of 60 low-income families found the quality of shared attention and fluid exchanges at age 2 predicted language at 3, more than the number of words."
+        ]
+       },
+       {
+        "t": "Text",
+        "children": [
+         "Caveats: these samples are small and correlational, and talkative children may draw more turns. Still, the finding is consistent across labs. What matters shifts with age: amount of talk around 2, then varied words, then stories and explanations later."
+        ]
+       }
+      ]
+     },
+     {
+      "t": "Section",
+      "heading": "Reading together (亲子共读)",
+      "collapsible": true,
+      "children": [
+       {
+        "t": "Text",
+        "children": [
+         "Strong, with a small effect. A meta-analysis of 19 randomized trials (2,594 children, ages 1–6) found interactive book sharing improved expressive language (effect size 0.41) and receptive language (0.26). Low-dose programs had little effect; more practice mattered. At this age, “reading” means pointing, naming, making the animal sounds, and letting her turn pages. Finishing the book is optional."
+        ]
+       }
+      ]
+     },
+     {
+      "t": "Section",
+      "heading": "Two languages",
+      "collapsible": true,
+      "children": [
+       {
+        "t": "Text",
+        "children": [
+         "Strong that it causes no delay. Bilingual toddlers’ total vocabulary (both languages added together) matched monolingual toddlers in a 22–30 month study; each single language is smaller. So count Xyla’s words in Mandarin and English together. What predicts skill in each language is how much she hears it, from how many different people, and how many of them are native speakers."
+        ]
+       },
+       {
+        "t": "Text",
+        "children": [
+         "Contested: the “bilingual brain advantage.” A meta-analysis of 152 adult studies found no reliable advantage after correcting for publication bias, and child meta-analyses find a tiny effect that largely disappears when corrected. The real benefits are the languages themselves and her connection to family. Practical point: English will likely dominate once daycare and school take over, so a rich Mandarin home is what keeps Mandarin alive."
+        ]
+       }
+      ]
+     },
+     {
+      "t": "Section",
+      "heading": "Gestures, pointing and baby signs",
+      "collapsible": true,
+      "children": [
+       {
+        "t": "Text",
+        "children": [
+         "Strong as a predictor. A meta-analysis of 25 studies found pointing predicts later language (correlation 0.35), especially pointing to share interest rather than to request. In a Science study, how many different gestures 14-month-olds used predicted their vocabulary at school entry. So her pointing, clapping and imitating are real language work."
+        ]
+       },
+       {
+        "t": "Text",
+        "children": [
+         "Weak for baby signs as a speech booster. A randomized trial of 40 babies found signing did not speed up language. It did make mothers more tuned in to their babies’ cues. Keep signs because they reduce frustration and add connection, not because they will make her talk sooner."
+        ]
+       }
+      ]
+     },
+     {
+      "t": "Section",
+      "heading": "Play: free, guided, or taught",
+      "collapsible": true,
+      "children": [
+       {
+        "t": "Text",
+        "children": [
+         "Moderate. A 2022 meta-analysis found “guided play” (the child leads, the adult adds a nudge or question) beat direct teaching for some early math and shape skills, and was similar for literacy and most other outcomes. A lab study found that when an adult showed one function of a toy as a lesson, children explored less and found fewer other functions. Studies are mostly of preschoolers, but the lesson fits toddlers: let her explore first, then join in."
+        ]
+       }
+      ]
+     },
+     {
+      "t": "Section",
+      "heading": "Self-control and executive function",
+      "collapsible": true,
+      "children": [
+       {
+        "t": "Text",
+        "children": [
+         "Strong that it matters later; weak that toddler training builds it. In about 1,000 New Zealand children followed to age 32, childhood self-control predicted health, wealth and staying out of trouble, even after accounting for IQ and family class, and a sibling comparison agreed. But there is little good evidence that drills at 1–2 years build it. What fits the age: predictable routines, waiting a few seconds in games, stop-and-go songs, simple choices, and calm limits."
+        ]
+       }
+      ]
+     },
+     {
+      "t": "Section",
+      "heading": "Sleep",
+      "collapsible": true,
+      "children": [
+       {
+        "t": "Text",
+        "children": [
+         "Moderate (expert consensus from a review of the evidence). Children 1–2 years need 11–14 hours in 24 hours, naps included, with regular times. WHO gives the same range."
+        ]
+       }
+      ]
+     },
+     {
+      "t": "Section",
+      "heading": "Nutrition: iron, DHA, milk",
+      "collapsible": true,
+      "children": [
+       {
+        "t": "Text",
+        "children": [
+         "Strong for iron. In a cohort followed to age 19, children with chronic severe iron deficiency as infants scored lower on thinking and memory tests, with no catch-up despite treatment. Confounding by poverty is possible, but brain mechanisms back it up. Ages 1–3 need about 7 mg iron a day, ideally from red meat, iron-fortified cereal, beans and lentils, with vitamin C foods. Too much milk crowds out iron: whole milk 2–3 cups (16–24 oz) a day is the consensus amount, and “toddler milks” are not recommended."
+        ]
+       },
+       {
+        "t": "Text",
+        "children": [
+         "Weak for DHA supplements. A Cochrane review found no clear benefit to development from DHA-enriched formula in term babies. Fish from the FDA “best choices” list twice a week (about 1 oz each at this age), like salmon, cod or shrimp, covers it."
+        ]
+       }
+      ]
+     },
+     {
+      "t": "Section",
+      "heading": "Screens",
+      "collapsible": true,
+      "children": [
+       {
+        "t": "Text",
+        "children": [
+         "Moderate. More screen time at 24 months predicted lower developmental screening scores at 36 months in a large cohort; the reverse direction did not hold, but effects were small. A meta-analysis of 42 studies linked more screen time and background TV to weaker language, while watching together with a parent was linked to slightly better language. Baby DVDs taught no words in a randomized trial. Guidance: none before 2 except video calls; after 2, up to 1 hour of quality programs watched together."
+        ]
+       }
+      ]
+     },
+     {
+      "t": "Section",
+      "heading": "Stress and the parent’s wellbeing",
+      "collapsible": true,
+      "children": [
+       {
+        "t": "Text",
+        "children": [
+         "Strong association. A meta-analysis of 193 studies (over 80,000 mother–child pairs) found maternal depression linked to more child emotional and behavior problems, strongest in young children. Part is genetic, part is fewer responsive moments. Your rest, help, and getting support early are part of her development plan, not separate from it."
+        ]
+       }
+      ]
+     },
+     {
+      "t": "Section",
+      "heading": "Outdoors and nature",
+      "collapsible": true,
+      "children": [
+       {
+        "t": "Text",
+        "children": [
+         "Weak to moderate. Reviews link green space and nature play to more activity, better attention and richer pretend play, but almost all evidence is observational. Low cost and plenty of other benefits (movement, light, sleep), so it’s worth doing anyway."
+        ]
+       }
+      ]
+     },
+     {
+      "t": "Section",
+      "heading": "Daycare and peers",
+      "collapsible": true,
+      "children": [
+       {
+        "t": "Text",
+        "children": [
+         "Moderate. In the large NICHD cohort, higher-quality child care before age 4½ was linked to slightly higher achievement and fewer behavior problems at 15. Very long hours were linked to a little more impulsivity. A meta-analysis found children under 3 have slightly higher stress hormone (cortisol) at daycare than at home, rising through the day. A quick, calm settling at drop-off like Xyla’s is a good sign. What to watch at daycare: warm, stable caregivers who talk with the children, not a curriculum."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Section",
+    "heading": "Overhyped vs under-rated",
+    "id": "hype",
+    "children": [
+     {
+      "t": "Table",
+      "columns": [
+       "Hyped",
+       "What tests found",
+       "Evidence"
+      ],
+      "rows": [
+       [
+        "Baby videos and apps for words",
+        "Toddlers learned no more words than controls; parents overestimated",
+        "Strong against"
+       ],
+       [
+        "“Your Baby Can Read”",
+        "7-month randomized trial: no reading gains",
+        "Strong against"
+       ],
+       [
+        "Flashcards, drilling colors, letters, numbers",
+        "No evidence of long-term benefit; teaching can narrow exploration",
+        "Weak for, indirect against"
+       ],
+       [
+        "Mozart for babies",
+        "Any music gave the same small, short boost; no Mozart effect",
+        "Strong against"
+       ],
+       [
+        "“The brain window closes at 3”",
+        "Oversold; most learning stays possible long after",
+        "Contested"
+       ],
+       [
+        "Bilingual = smarter brain",
+        "Advantage shrinks to near zero after bias correction",
+        "Contested"
+       ],
+       [
+        "Baby signs = earlier talking",
+        "No speed-up in a randomized trial",
+        "Weak"
+       ],
+       [
+        "DHA, toddler milks, “brain” formulas",
+        "No clear development benefit",
+        "Weak"
+       ],
+       [
+        "Counting words heard",
+        "Back-and-forth turns predict better than totals",
+        "Moderate"
+       ]
+      ]
+     },
+     {
+      "t": "ProsCons",
+      "prosHeading": "Under-rated",
+      "consHeading": "Safe to skip",
+      "pros": [
+       "Waiting 5–10 seconds for her turn",
+       "Reading the same book again and again",
+       "Real chores she can help with",
+       "Sleep and a boring, steady routine",
+       "Iron at most meals",
+       "About 3 hours of moving a day, outside in any weather",
+       "Your own rest and mood",
+       "Letting her struggle a little before helping"
+      ],
+      "cons": [
+       "Flashcards and quizzing (“what color is this?”)",
+       "Learning apps and baby TV",
+       "Expensive “educational” toys; boxes, pots and blocks work as well",
+       "Supplements beyond what the pediatrician suggests",
+       "Comparing her word count to other toddlers"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Section",
+    "heading": "Language and colors: does it matter now?",
+    "id": "colors",
+    "children": [
+     {
+      "t": "Table",
+      "columns": [
+       "Age",
+       "What typically happens with color"
+      ],
+      "rows": [
+       [
+        "4–6 months",
+        "Babies already sort hues into red, yellow, green, blue and purple categories by sight"
+       ],
+       [
+        "Second year",
+        "Can match and group by color in play before knowing the words"
+       ],
+       [
+        "About 19 months",
+        "Earliest reliable understanding of a few color words in lab tests"
+       ],
+       [
+        "2–3 years",
+        "Says color words, often mixed up or used for the wrong color; this is normal"
+       ],
+       [
+        "About 3–4 years",
+        "Most basic color names used correctly; brown and gray often later"
+       ]
+      ]
+     },
+     {
+      "t": "Text",
+      "children": [
+       "Does language at this age matter? Yes, strongly, but in the form of understanding and back-and-forth, not drilled words. Understanding at 18 months predicts later language better than how many words a child says, and most late talkers reach the normal range by school age, though as a group they stay a little behind in grammar."
+      ]
+     },
+     {
+      "t": "Text",
+      "children": [
+       "Do colors matter now? Not much. Darwin himself thought his children were color blind because they learned color words so late. Researchers describe color words as “slow mapping”: children learn them gradually by hearing them used as describing words over months and years. Teaching them early has no evidence of long-term brain benefit. Children learn color words more easily when the color comes as a description in a sentence (“the red car”) than as a bare label (“red!”). So: mention colors naturally, let her sort things in play, skip the quiz."
+      ]
+     },
+     {
+      "t": "Callout",
+      "tone": "info",
+      "lead": "For Xyla",
+      "children": [
+       "Pausing pressure to talk is well supported. Keep the conversation going with her body: respond to every point and gesture with words in Mandarin, and let English come from daycare."
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Section",
+    "heading": "Body and movement",
+    "id": "motor",
+    "children": [
+     {
+      "t": "Text",
+      "children": [
+       "Moderate evidence, practical value high. Walking alone normally starts anywhere from 8 to 17.6 months (WHO study across 5 countries), so a few steps at 13 months is right on track. Babies who start walking show a jump in language, compared with same-age crawlers; walking lets them carry things to people and share. WHO advises at least 180 minutes of varied activity a day for 1–2-year-olds, including some energetic play, and not being strapped in for more than an hour at a time."
+      ]
+     },
+     {
+      "t": "BulletList",
+      "items": [
+       "Walking: barefoot indoors when safe, push toys or a sturdy box, uneven ground outside",
+       "Climbing: couch cushions, low steps, playground ladders with you close",
+       "Hands: stacking, in-and-out containers, crayons, tearing paper, pouring water and sand",
+       "Spatial play: blocks and puzzles at 2–4 years predicted later spatial and early math skills (moderate, correlational)",
+       "Risky play: a review of 21 studies found more risky outdoor play linked to more activity and better social skills, with no rise in serious injuries (mostly older children, lower-quality studies)"
+      ]
+     },
+     {
+      "t": "Text",
+      "children": [
+       "Safety balance: let her try climbing low things and walking on uneven ground, and stay close enough to catch. Keep the real hazards locked away: stair gates at the top, furniture anchored, window guards, medicines and cleaners locked, water always supervised."
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Section",
+    "heading": "Feelings and social life",
+    "id": "social",
+    "children": [
+     {
+      "t": "BulletList",
+      "items": [
+       "Temperament is partly inborn. Notice whether she is cautious or bold and adjust; don’t try to change her nature.",
+       "Tantrums: in 1,490 preschoolers, 84% had at least one in a month, but only 9% had them daily. Expect them; worry only if they are daily, very long, or violent.",
+       "Labeling feelings: parents’ talk about feelings and thoughts predicts later emotional understanding (meta-analysis, moderate). The effect is clearer after 2, but naming feelings now builds the habit.",
+       "Independence: offer two choices, let her help, let her try before you step in.",
+       "Peers: at this age children play side by side more than together. Help with turns; sharing comes later.",
+       "Daycare drop-off: a short, steady goodbye ritual; never sneak away."
+      ]
+     },
+     {
+      "t": "Text",
+      "children": [
+       "What to say in a meltdown, briefly: “你很生气，因为要回家了。我们不打人。我在这里。” (You’re angry because we have to go home. We don’t hit. I’m here.) Name the feeling, hold the limit, stay close."
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Section",
+    "heading": "The plan, stage by stage",
+    "id": "plan",
+    "children": [
+     {
+      "t": "Stages",
+      "stages": [
+       {
+        "value": "12-15",
+        "label": "12–15 mo",
+        "focus": [
+         "Walking confidence: standing alone, first steps, cruising, squatting to pick things up",
+         "Body talk: pointing, waving, nodding, signs, “show me” games (她的强项)",
+         "Back-and-forth turns in Mandarin at home, with English at daycare",
+         "Self-help: open cup with a little water, finger feeding, starting a spoon"
+        ],
+        "daily": [
+         "Many short walking chances: barefoot on the floor, pushing a sturdy box or chair, walking to you",
+         "2–3 short book shares (亲子共读): she points, you name it, you wait",
+         "Action songs with a pause before each move (《小手拍拍》, “Wheels on the Bus”)",
+         "Signs during routines (more 还要, all done 吃完了, up 抱), said together with the word",
+         "Let her help: fetch her shoes, put socks in the basket, hand you the cup",
+         "A few sips from an open cup at meals or in the bath"
+        ],
+        "weekly": [
+         "2–3 outdoor play blocks: grass, sand, leaves, puddles in rain gear",
+         "One social outing: library story time (Mandarin or English), a playdate or a toddler gym session",
+         "Rotate a few toys; keep the rest out of sight"
+        ],
+        "expect": [
+         "Takes a few steps on her own",
+         "Points to ask for something or to get help",
+         "Follows directions given with a gesture plus words (“give me the toy” with your hand out)",
+         "Looks at a familiar object when you name it",
+         "Tries to say 1–2 words besides mama or dada, in either language",
+         "Stacks two small objects; copies other children; claps when excited"
+        ],
+        "flags": [
+         "Lost a skill she used to have (any age: call right away)",
+         "Not pointing to ask for things, and not looking where you point",
+         "Doesn’t look at a familiar object when you name it, or doesn’t turn to her name",
+         "Not walking yet is still within normal range until about 17–18 months; mention it at the 15-month visit"
+        ]
+       },
+       {
+        "value": "15-18",
+        "label": "15–18 mo",
+        "focus": [
+         "From walking to climbing: on and off the couch, low steps with a hand",
+         "Hands: scribbling, putting things in and taking them out, a spoon",
+         "Pretend play begins: feeding a doll, talking on a toy phone",
+         "First words in either language; signs and gestures keep doing most of the talking"
+        ],
+        "daily": [
+         "A pillow or cushion “mountain” to climb (爬上爬下)",
+         "Crayon and big paper, or finger paint in the high chair",
+         "“Show me” body parts at bath or dressing (鼻子在哪里?)",
+         "Two choices for small things (“banana or apple?”), held up so she can point",
+         "Name her feelings in a few words, with your face and voice",
+         "Copy her sounds and gestures, then add one new one and wait"
+        ],
+        "weekly": [
+         "Playground with low structures and a slide she can climb",
+         "Water and sand play: pouring, scooping, filling",
+         "A “help cook” moment: washing vegetables, stirring cold things"
+        ],
+        "expect": [
+         "Walks without holding on",
+         "Tries to say 3 or more words besides mama or dada (count both languages together)",
+         "Follows a one-step direction without a gesture (“give it to me”)",
+         "Points to show you something interesting",
+         "Helps dress by pushing an arm through or lifting a foot (she already does this)",
+         "Scribbles, drinks from an open cup with some spills, tries a spoon, climbs on and off a couch"
+        ],
+        "flags": [
+         "Not walking by about 18 months",
+         "No words at all in either language by 18 months",
+         "Not pointing to show you things, or not following simple directions",
+         "The 18-month visit usually includes a routine autism screening questionnaire; it is standard, not a sign of concern"
+        ]
+       },
+       {
+        "value": "18-21",
+        "label": "18–21 mo",
+        "focus": [
+         "Words often speed up somewhere in this window (but timing varies a lot)",
+         "Running, kicking, climbing stairs with help",
+         "Early self-control: waiting a few seconds, stop-and-go games",
+         "Tantrums usually rise here; calm, predictable responses matter more than any technique"
+        ],
+        "daily": [
+         "Add one word to hers: she says “球”, you say “大球! 红色的大球”",
+         "Read the same favorite books, then ask “where’s the dog?” and let her point",
+         "Stop-and-go games: freeze dance, “ready, set… go!” with a long pause",
+         "Small real chores: wipe the table, carry napkins, put toys in a bin",
+         "Colors in passing, as describing words: “the red cup”, “蓝色的车” (no quizzing)"
+        ],
+        "weekly": [
+         "Nature walk with a bag to collect leaves, sticks and stones, then sort them at home",
+         "Ball play: kick, roll, throw",
+         "A playdate with an adult close by to help with taking turns"
+        ],
+        "expect": [
+         "Plays pretend with a doll or toy food",
+         "Understands far more than she says; understanding is the best predictor",
+         "Points to pictures in a book when asked",
+         "More gestures than pointing and waving, like nodding yes or blowing a kiss"
+        ],
+        "flags": [
+         "Not following simple spoken directions in either language",
+         "Not using gestures to communicate",
+         "Words she used are gone",
+         "Any worry about hearing: ask for a hearing check"
+        ]
+       },
+       {
+        "value": "21-24",
+        "label": "21–24 mo",
+        "focus": [
+         "Two-word combinations (“more milk”, “妈妈抱”)",
+         "Running, kicking a ball, walking up a few stairs",
+         "Puzzles, block towers, taking lids off: spatial play",
+         "Feelings and empathy: noticing when someone is sad",
+         "Independence (“me do!”) with clear, kind limits"
+        ],
+        "daily": [
+         "Simple 3–4 piece puzzles and blocks; name shapes and positions (on, under, next to)",
+         "Pretend play together: feed the doll, cook, put the bear to bed (过家家)",
+         "Feelings with a reason: “你很难过，因为积木倒了”",
+         "Let her do it herself when time allows (shoes, spoon, climbing into the car seat)",
+         "Talk about what happened earlier and what comes next"
+        ],
+        "weekly": [
+         "A playdate or toddler class with peers",
+         "An outing with lots to name: bus ride, market, aquarium, beach",
+         "Library visit to pick new books in both languages"
+        ],
+        "expect": [
+         "Says at least 2 words together, like “more milk”",
+         "Points to at least 2 body parts and to things in a book when asked",
+         "Runs, kicks a ball, walks up a few stairs, eats with a spoon",
+         "Notices when others are hurt or upset; looks at your face in new situations",
+         "Plays with more than one toy at a time (toy food on a toy plate)"
+        ],
+        "flags": [
+         "No two-word phrases by 24 months",
+         "Fewer than about 50 words across both languages at 24 months (a common late-talker cut-off)",
+         "Not running, not using a spoon, no pretend play",
+         "Doesn’t notice others’ feelings or doesn’t check your face",
+         "Any loss of skills, at any age"
+        ]
+       }
+      ],
+      "headings": {
+       "focus": "Focus",
+       "daily": "Every day",
+       "weekly": "Every week",
+       "expect": "What most children do by the end of this stage",
+       "flags": "Gently raise with the pediatrician"
+      }
+     },
+     {
+      "t": "Text",
+      "children": [
+       "Milestones are what about 75% of children do by that age, so plenty of healthy children are later on some. The pediatrician can do a standard screening any time you ask."
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Section",
+    "heading": "A simple daily rhythm",
+    "id": "rhythm",
+    "children": [
+     {
+      "t": "Section",
+      "heading": "Daycare days",
+      "children": [
+       {
+        "t": "Rows",
+        "rows": [
+         {
+          "lead": "Wake",
+          "title": "Cuddle and dress",
+          "detail": "“Lift your leg” game in Mandarin; no phone for the first 15 minutes"
+         },
+         {
+          "lead": "Breakfast",
+          "title": "Self-feeding with an open cup",
+          "detail": "Iron food plus a fruit; name what she points at"
+         },
+         {
+          "lead": "Drop-off",
+          "title": "Same short goodbye every day",
+          "detail": "A hug, one phrase, a wave"
+         },
+         {
+          "lead": "Daycare",
+          "title": "Peers, movement, English",
+          "detail": "Ask the teachers what she enjoyed, to talk about later"
+         },
+         {
+          "lead": "Pickup",
+          "title": "20–30 min outside",
+          "detail": "Walk, puddles, leaves; rain gear makes any weather fine"
+         },
+         {
+          "lead": "Dinner",
+          "title": "Family meal together",
+          "detail": "Talk about her day with gestures; she helps carry a napkin"
+         },
+         {
+          "lead": "Bath",
+          "title": "Action songs and body parts",
+          "detail": "Pause before each move so she fills it in"
+         },
+         {
+          "lead": "Bedtime",
+          "title": "Same routine, 2 books",
+          "detail": "Aim for 11–14 hours of sleep in 24 including naps"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "Section",
+      "heading": "Weekends",
+      "children": [
+       {
+        "t": "Rows",
+        "rows": [
+         {
+          "lead": "Morning",
+          "title": "Big outdoor block, 1–2 hours",
+          "detail": "Park, trail, beach or playground; let her lead"
+         },
+         {
+          "lead": "Late morning",
+          "title": "One social thing",
+          "detail": "Story time, a playdate, or a toddler gym open play"
+         },
+         {
+          "lead": "Nap",
+          "title": "Protect the nap",
+          "detail": "Plan outings around it"
+         },
+         {
+          "lead": "Afternoon",
+          "title": "Free play plus one guided play",
+          "detail": "Blocks, puzzle, pretend cooking or water play; she leads"
+         },
+         {
+          "lead": "Any time",
+          "title": "Real chores together",
+          "detail": "Laundry to the basket, wiping, washing vegetables"
+         },
+         {
+          "lead": "Each parent",
+          "title": "A real break",
+          "detail": "Each parent gets time off; it counts as part of the plan"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Section",
+    "heading": "Sources",
+    "id": "sources",
+    "children": [
+     {
+      "t": "Section",
+      "heading": "Responsive care, talk and reading",
+      "children": [
+       {
+        "t": "LinkCards",
+        "links": [
+         {
+          "title": "Conversational turns at 18–24 mo predict outcomes 10 years later (Gilkerson 2018)",
+          "site": "Cohort, n=146 · Moderate",
+          "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6192025/"
+         },
+         {
+          "title": "Beyond the 30-million-word gap: turns and brain function (Romeo 2018)",
+          "site": "Brain imaging, n=36 · Moderate",
+          "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5945324/"
+         },
+         {
+          "title": "Reexamining the word gap (Sperry 2019)",
+          "site": "Replication challenge · Contested",
+          "href": "https://pubmed.ncbi.nlm.nih.gov/29707767/"
+         },
+         {
+          "title": "Communication quality and language success (Hirsh-Pasek 2015)",
+          "site": "Cohort, n=60 · Moderate",
+          "href": "https://pubmed.ncbi.nlm.nih.gov/26048887/"
+         },
+         {
+          "title": "Quantity and quality of child-directed speech (Rowe 2012)",
+          "site": "Cohort, n=50 · Moderate",
+          "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3440540/"
+         },
+         {
+          "title": "Shared book reading interventions (Dowdall 2020)",
+          "site": "Meta-analysis, 19 RCTs · Strong",
+          "href": "https://onlinelibrary.wiley.com/doi/10.1111/cdev.13225"
+         },
+         {
+          "title": "Less is more: sensitivity and attachment interventions (2003)",
+          "site": "Meta-analysis, 70 studies · Strong",
+          "href": "https://pubmed.ncbi.nlm.nih.gov/12696839/"
+         },
+         {
+          "title": "5 steps for serve and return",
+          "site": "Harvard Center on the Developing Child · Guide",
+          "href": "https://developingchild.harvard.edu/wp-content/uploads/2024/10/HCDC_ServeReturn_for_Parents_Caregivers_2019.pdf"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "Section",
+      "heading": "Bilingualism, gesture and colors",
+      "children": [
+       {
+        "t": "LinkCards",
+        "links": [
+         {
+          "title": "Total and conceptual vocabulary in bilingual toddlers (Hoff)",
+          "site": "Cohort · Strong (replicated)",
+          "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4337205/"
+         },
+         {
+          "title": "Properties of dual language exposure (Place & Hoff 2011)",
+          "site": "Cohort · Moderate",
+          "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4144198/"
+         },
+         {
+          "title": "Bilingual cognitive advantage in children (Gunnerud 2020)",
+          "site": "Meta-analysis · Contested",
+          "href": "https://pubmed.ncbi.nlm.nih.gov/32914991/"
+         },
+         {
+          "title": "Pointing and language development (Colonnesi 2010)",
+          "site": "Meta-analysis, 25 studies · Strong",
+          "href": "https://doi.org/10.1016/j.dr.2010.10.001"
+         },
+         {
+          "title": "Early gesture and vocabulary at school entry (Rowe & Goldin-Meadow 2009)",
+          "site": "Cohort · Moderate",
+          "href": "https://pubmed.ncbi.nlm.nih.gov/19213922/"
+         },
+         {
+          "title": "To sign or not to sign? (Kirk 2013)",
+          "site": "RCT, n=40 · Weak for speed-up",
+          "href": "https://pubmed.ncbi.nlm.nih.gov/23033858/"
+         },
+         {
+          "title": "Biological origins of color categorization (Skelton 2017)",
+          "site": "Infant experiments · Moderate",
+          "href": "https://www.pnas.org/doi/full/10.1073/pnas.1612881114"
+         },
+         {
+          "title": "Infants show early comprehension of color words (Forbes & Plunkett)",
+          "site": "Lab study, n=146 · Moderate",
+          "href": "https://ueaeprints.uea.ac.uk/id/eprint/69281/1/Accepted_manuscript.pdf"
+         },
+         {
+          "title": "The developmental acquisition of basic colour terms (Pitchford & Mullen)",
+          "site": "Review · Moderate",
+          "href": "https://www.mvr.mcgill.ca/Kathy/PDF-05-09/Pitchford-Mullen-2006.pdf"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "Section",
+      "heading": "Movement, play, self-control",
+      "children": [
+       {
+        "t": "LinkCards",
+        "links": [
+         {
+          "title": "WHO guidelines on activity, sitting and sleep for under-5s",
+          "site": "WHO 2019 · Guideline",
+          "href": "https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more"
+         },
+         {
+          "title": "WHO windows of achievement for motor milestones",
+          "site": "5-country study · Strong",
+          "href": "https://pubmed.ncbi.nlm.nih.gov/16817682/"
+         },
+         {
+          "title": "Language development and walking (Walle & Campos 2014)",
+          "site": "Cohort, n=44 · Moderate",
+          "href": "http://pubmed.ncbi.nlm.nih.gov/23750505"
+         },
+         {
+          "title": "Risky outdoor play and health (Brussoni 2015)",
+          "site": "Systematic review · Moderate",
+          "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4483710/"
+         },
+         {
+          "title": "Guided play vs direct instruction (Skene 2022)",
+          "site": "Meta-analysis · Moderate",
+          "href": "https://pubmed.ncbi.nlm.nih.gov/35018635/"
+         },
+         {
+          "title": "Instruction limits exploration (Bonawitz 2011)",
+          "site": "Lab experiments · Moderate",
+          "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3369499/"
+         },
+         {
+          "title": "Early puzzle play and spatial skill (Levine 2012)",
+          "site": "Cohort · Moderate",
+          "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3289766/"
+         },
+         {
+          "title": "Childhood self-control predicts adult outcomes (Moffitt 2011)",
+          "site": "Cohort, n=1,000 · Strong",
+          "href": "https://pubmed.ncbi.nlm.nih.gov/21262822/"
+         },
+         {
+          "title": "Executive function activities for 18–36 months",
+          "site": "Harvard Center · Guide",
+          "href": "https://developingchild.harvard.edu/wp-content/uploads/2024/10/Executive-Function-Activities-for-18-to-36-month-olds.pdf"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "Section",
+      "heading": "Sleep, nutrition, screens",
+      "children": [
+       {
+        "t": "LinkCards",
+        "links": [
+         {
+          "title": "Recommended sleep for children (AASM 2016)",
+          "site": "Expert consensus · Moderate",
+          "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877308/"
+         },
+         {
+          "title": "Iron deficiency in infancy and functioning at 19 years (Lozoff)",
+          "site": "Cohort · Strong",
+          "href": "https://ncbi.nlm.nih.gov/pmc/articles/PMC3151652/"
+         },
+         {
+          "title": "AAP: preventing iron deficiency, ages 0–3",
+          "site": "AAP 2010 · Guideline",
+          "href": "https://pubmed.ncbi.nlm.nih.gov/20923825/"
+         },
+         {
+          "title": "Healthy beverages for young children",
+          "site": "Healthy Eating Research 2019 · Consensus",
+          "href": "https://healthyeatingresearch.org/wp-content/uploads/2019/09/HER-HealthyBeverage-ConsensusStatement.pdf"
+         },
+         {
+          "title": "DHA in formula for term infants",
+          "site": "Cochrane review · Weak benefit",
+          "href": "https://www.cochrane.org/evidence/CD000376_long-chain-polyunsaturated-fatty-acid-supplementation-infants-born-term"
+         },
+         {
+          "title": "Advice about eating fish (children 1–11)",
+          "site": "FDA/EPA · Guideline",
+          "href": "https://www.fda.gov/food/consumers/advice-about-eating-fish"
+         },
+         {
+          "title": "Screen time and developmental screening (Madigan 2019)",
+          "site": "Cohort · Moderate",
+          "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6439882/"
+         },
+         {
+          "title": "Screen use and child language (Madigan 2020)",
+          "site": "Meta-analysis, 42 studies · Moderate",
+          "href": "https://jamanetwork.com/journals/jamapediatrics/fullarticle/2762864"
+         },
+         {
+          "title": "Do babies learn from baby media? (DeLoache 2010)",
+          "site": "RCT · Strong against",
+          "href": "https://pubmed.ncbi.nlm.nih.gov/20855901/"
+         },
+         {
+          "title": "Can babies learn to read? (Neuman 2014)",
+          "site": "RCT · Strong against",
+          "href": "https://www.researchgate.net/publication/273814238_Can_Babies_Learn_to_Read_A_Randomized_Trial_of_Baby_Media"
+         },
+         {
+          "title": "Mozart effect meta-analysis (Pietschnig 2010)",
+          "site": "Meta-analysis · Strong against",
+          "href": "https://doi.org/10.1016/j.intell.2010.03.001"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "Section",
+      "heading": "Wellbeing, daycare, feelings, milestones",
+      "children": [
+       {
+        "t": "LinkCards",
+        "links": [
+         {
+          "title": "Maternal depression and child outcomes (Goodman 2011)",
+          "site": "Meta-analysis, 193 studies · Strong",
+          "href": "https://pubmed.ncbi.nlm.nih.gov/21052833/"
+         },
+         {
+          "title": "Child care effects to age 15 (NICHD, Vandell 2010)",
+          "site": "Cohort · Moderate",
+          "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2938040/"
+         },
+         {
+          "title": "Cortisol at daycare (Vermeer & van IJzendoorn 2006)",
+          "site": "Meta-analysis · Moderate",
+          "href": "https://doi.org/10.1016/j.ecresq.2006.07.004"
+         },
+         {
+          "title": "Green space and early childhood development",
+          "site": "Systematic review · Weak",
+          "href": "https://doi.org/10.1515/reveh-2019-0046"
+         },
+         {
+          "title": "Temper loss in early childhood (Wakschlag 2012)",
+          "site": "Survey, n=1,490 · Strong",
+          "href": "https://pubmed.ncbi.nlm.nih.gov/22928674/"
+         },
+         {
+          "title": "Parents’ mental state talk and social understanding (Tompkins 2018)",
+          "site": "Meta-analysis · Moderate",
+          "href": "https://onlinelibrary.wiley.com/doi/10.1111/sode.12280"
+         },
+         {
+          "title": "Late talkers: language outcomes",
+          "site": "Review · Moderate",
+          "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2862655/"
+         },
+         {
+          "title": "Evidence-informed milestones (Zubler 2022)",
+          "site": "AAP/CDC review · Strong",
+          "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9680195/"
+         },
+         {
+          "title": "CDC milestones by 15 months",
+          "site": "CDC",
+          "href": "https://www.cdc.gov/act-early/milestones/15-months.html"
+         },
+         {
+          "title": "CDC milestones by 18 months",
+          "site": "CDC",
+          "href": "https://www.cdc.gov/act-early/milestones/18-months.html"
+         },
+         {
+          "title": "CDC milestones by 2 years",
+          "site": "CDC",
+          "href": "https://www.cdc.gov/act-early/milestones/2-years.html"
+         },
+         {
+          "title": "Revisiting “The Myth of the First Three Years”",
+          "site": "Briefing on Bruer · Contested",
+          "href": "https://blogs.kent.ac.uk/parentingculturestudies/files/2011/09/Special-briefing-on-The-Myth.pdf"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "Text",
+      "children": [
+       "A starting plan, not medical advice. Checked against the sources above on Nov 26, 2026."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

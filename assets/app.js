@@ -638,6 +638,94 @@
     footer(root);
   }
 
+  /* ---------- research record pages (topics/<id>.json with kind:"research"; English only) ---------- */
+  function rTableHTML(cols, rows) {
+    return '<div class="tblwrap" tabindex="0"><table class="rtable"><thead><tr>' + arr(cols).map(function (c) { return '<th>' + esc(c) + '</th>'; }).join('') + '</tr></thead><tbody>' +
+      arr(rows).map(function (r) { return '<tr>' + arr(r).map(function (c, i) { return i === 0 ? '<th scope="row">' + esc(c) + '</th>' : '<td>' + esc(c) + '</td>'; }).join('') + '</tr>'; }).join('') + '</tbody></table></div>';
+  }
+  function rBlockHTML(n, depth) {
+    if (n == null) return '';
+    if (typeof n === 'string') return '<p>' + esc(n) + '</p>';
+    var kids = arr(n.children);
+    switch (n.t) {
+      case 'Text': return '<p>' + kids.map(function (k) { return typeof k === 'string' ? esc(k) : rBlockHTML(k, depth); }).join('') + '</p>';
+      case 'Callout': return '<div class="callout' + (n.tone === 'info' ? ' info' : '') + '">' + (n.lead ? '<b>' + esc(n.lead) + '</b><br>' : '') + kids.map(function (k) { return typeof k === 'string' ? esc(k) : rBlockHTML(k, depth); }).join('') + '</div>';
+      case 'BulletList': return '<ul class="rlist">' + arr(n.items).map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>';
+      case 'NumberedList': return '<ol class="rlist">' + arr(n.items).map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ol>';
+      case 'Table': return rTableHTML(n.columns, n.rows);
+      case 'ProsCons': return '<div class="pcgrid"><div class="card pc pro"><h4>✅ ' + esc(n.prosHeading || '') + '</h4><ul>' + arr(n.pros).map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></div>' +
+        '<div class="card pc con"><h4>⏭️ ' + esc(n.consHeading || '') + '</h4><ul>' + arr(n.cons).map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></div></div>';
+      case 'Rows': return rTableHTML(['When', 'What', 'How'], arr(n.rows).map(function (r) { return [r.lead, r.title, r.detail]; }));
+      case 'LinkCards': return '<ul class="sources rsources">' + arr(n.links).map(function (l) { return '<li><a href="' + esc(l.href) + '" target="_blank" rel="noopener">' + esc(l.title) + '</a>' + (l.site ? ' <span class="small">· ' + esc(l.site) + '</span>' : '') + '</li>'; }).join('') + '</ul>';
+      case 'Stages': {
+        var H = n.headings || {};
+        return '<div class="stages"><div class="filters" role="tablist" aria-label="Stage">' + arr(n.stages).map(function (s, i) {
+          return '<button type="button" role="tab" data-stage="' + i + '" aria-pressed="' + (i === 0) + '" aria-selected="' + (i === 0) + '">' + esc(s.label) + '</button>'; }).join('') + '</div>' +
+          arr(n.stages).map(function (s, i) {
+            return '<div class="stagepanel card pcard" data-panel="' + i + '"' + (i ? ' hidden' : '') + '><h3>' + esc(s.label) + '</h3>' +
+              ['focus', 'daily', 'weekly', 'expect', 'flags'].map(function (k) { return '<h4>' + esc(H[k] || k) + '</h4><ul class="rlist">' + arr(s[k]).map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>'; }).join('') + '</div>';
+          }).join('') + '</div>';
+      }
+      case 'Section': {
+        var inner = kids.map(function (k) { return rBlockHTML(k, depth + 1); }).join('');
+        if (n.collapsible) return '<details class="card rdetail"' + (n.defaultOpen ? ' open' : '') + '><summary><span class="t">' + esc(n.heading) + '</span></summary><div class="body">' + inner + '</div></details>';
+        return '<div class="rsub"><h3>' + esc(n.heading) + '</h3>' + inner + '</div>';
+      }
+      default: return kids.map(function (k) { return rBlockHTML(k, depth); }).join('');
+    }
+  }
+  function buildResearch(d) {
+    var P = d.page || {}, kids = arr(P.children);
+    document.title = P.title + ' · ' + t.pageTitle;
+    var root = document.getElementById('app'); root.innerHTML = '';
+    var h = el('header', { class: 'hero', lang: 'en' });
+    h.innerHTML = '<div class="toprow"><a class="back" href="' + path('index.html') + '">' + t.home + '</a>' + langToggleHTML(false) + '</div>' +
+      '<p class="recbadge">🗂️ Research record · ' + esc(d.recordDate || '') + '</p>' +
+      '<h1>' + esc(d.emoji || '') + ' ' + esc(P.title) + '</h1><p class="sub">' + esc(P.summary || '') + '</p>' +
+      (lang === 'zh' ? '<div class="callout" lang="zh-Hans"><b>这一页只有英文版。</b>研究原文和来源都是英文的，为了不走样就没翻译。中文版要点在第11周的“爸爸妈妈一起聊”。</div>' : '') +
+      '<div class="callout info">A snapshot of what the research said on ' + esc(d.recordDate || '') + '. A starting plan, not medical advice. Evidence ratings: Strong, Moderate, Weak, Contested (explained below).</div>';
+    root.appendChild(h);
+    var toc = kids.filter(function (k) { return k && k.t === 'TableOfContents'; })[0];
+    if (toc) { var nv = el('nav', { class: 'jump', 'aria-label': 'Jump', lang: 'en' }); nv.innerHTML = arr(toc.items).map(function (x) { return '<a href="#' + esc(x.id) + '">' + esc(x.label) + '</a>'; }).join(''); root.appendChild(nv); }
+    kids.forEach(function (k) {
+      if (!k || k.t === 'TableOfContents') return;
+      safe(function sec() {
+        var s = el('section', { id: k.id || '', class: 'research', lang: 'en' });
+        s.innerHTML = '<h2>' + esc(k.heading || '') + '</h2>' + arr(k.children).map(function (c) { return rBlockHTML(c, 1); }).join('');
+        root.appendChild(s);
+      });
+    });
+    root.addEventListener('click', function (e) {
+      var b = e.target.closest && e.target.closest('[data-stage]'); if (!b) return;
+      var wrap = b.closest('.stages'), i = b.getAttribute('data-stage');
+      Array.prototype.forEach.call(wrap.querySelectorAll('[data-stage]'), function (x) { var on = x === b; x.setAttribute('aria-pressed', on); x.setAttribute('aria-selected', on); });
+      Array.prototype.forEach.call(wrap.querySelectorAll('[data-panel]'), function (p) { p.hidden = p.getAttribute('data-panel') !== i; });
+    });
+    footer(root);
+  }
+
+  /* ---------- week section: Mama & Daddy talk it through (w.talk) ---------- */
+  function renderTalk(w, root) {
+    var k = w.talk; if (!k || !arr(k.rows).length) return;
+    var s = section('talk', k.title, k.hint);
+    s.insertAdjacentHTML('beforeend',
+      (k.intro ? '<p>' + k.intro + '</p>' : '') +
+      '<div class="tblwrap" tabindex="0"><table class="rtable talktable"><thead><tr>' + arr(k.tableHead).map(function (c) { return '<th>' + c + '</th>'; }).join('') + '</tr></thead><tbody>' +
+      k.rows.map(function (r) { return '<tr><td>' + (r[0] || '') + '</td><td>' + (r[1] || '') + '</td></tr>'; }).join('') + '</tbody></table></div>' +
+      (k.tableNote ? '<p class="small">' + k.tableNote + '</p>' : '') +
+      arr(k.blocks).map(function (b) { return '<div class="card pcard talkblock"><h3>' + esc(b.icon || '') + ' ' + b.title + '</h3>' + linesHTML(b.lines) + '</div>'; }).join('') +
+      (k.link ? '<p class="talklink"><a href="' + esc(path(k.link.href)) + '">' + k.link.label + '</a></p>' : '') +
+      (k.printBtn ? '<p><button type="button" class="mbtn talk-print">' + k.printBtn + '</button></p>' : ''));
+    s.addEventListener('click', function (e) {
+      if (!(e.target.closest && e.target.closest('.talk-print'))) return;
+      Array.prototype.forEach.call(s.querySelectorAll('details'), function (x) { x.open = true; });
+      document.body.classList.add('printing-talk');
+      var done = function () { document.body.classList.remove('printing-talk'); window.removeEventListener('afterprint', done); };
+      window.addEventListener('afterprint', done); window.print(); setTimeout(done, 1500);
+    });
+    root.appendChild(s);
+  }
+
   /* ---------- pages ---------- */
 
   /* ---------- baby signs (recurring section; tracker is global per sign id, so it carries across weeks) ---------- */
@@ -711,10 +799,11 @@
     var root = document.getElementById('app'); root.innerHTML = '';
     renderHero(w, root);
     if (/^week-/.test(d.id)) safe(renderNotes, w, root);
-    var have = { big3: w.bigThree, topics: w.cards, signs: w.signs, today: w.daily, quiz: w.quiz, play: w.plays, scripts: w.scripts, next: w.timeline, more: w.details, watch: w.watch };
+    var have = { big3: w.bigThree, talk: w.talk, topics: w.cards, signs: w.signs, today: w.daily, quiz: w.quiz, play: w.plays, scripts: w.scripts, next: w.timeline, more: w.details, watch: w.watch };
     if (w.signs && w.signs.nav) t.nav = Object.assign({}, t.nav, { signs: w.signs.nav });
-    renderNav(root, ['big3', 'topics', 'signs', 'today', 'quiz', 'play', 'scripts', 'next', 'more', 'watch'].filter(function (k) { return have[k]; }));
-    [renderBig3, renderWeekTopics, renderCards, renderSigns, renderChecklist, renderQuiz, renderPlay, renderScripts, renderTimeline, renderDetails, renderWatch, renderVideos, renderSources]
+    if (w.talk && w.talk.nav) t.nav = Object.assign({}, t.nav, { talk: w.talk.nav });
+    renderNav(root, ['big3', 'talk', 'topics', 'signs', 'today', 'quiz', 'play', 'scripts', 'next', 'more', 'watch'].filter(function (k) { return have[k]; }));
+    [renderBig3, renderTalk, renderWeekTopics, renderCards, renderSigns, renderChecklist, renderQuiz, renderPlay, renderScripts, renderTimeline, renderDetails, renderWatch, renderVideos, renderSources]
       .forEach(function (fn) { safe(fn, w, root); });
     footer(root);
     } finally { t = t0; }
@@ -813,7 +902,7 @@
     try {
       if (recipeId) buildRecipe(DATA);
       else if (isRecipeList) buildRecipeList(DATA);
-      else if (topicId) (DATA && DATA.kind === 'guide' ? buildGuide : buildTopic)(DATA);
+      else if (topicId) (DATA && DATA.kind === 'research' ? buildResearch : DATA && DATA.kind === 'guide' ? buildGuide : buildTopic)(DATA);
       else if (isWeek) buildWeek(DATA);
       else buildHome(DATA);
     } catch (e) { if (window.console) console.error(e); fail(e.message); }

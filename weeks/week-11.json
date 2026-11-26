@@ -1245,7 +1245,118 @@
     ],
     "time": "2 min"
    }
-  ]
+  ],
+  "talk": {
+   "nav": "💬 Mama + Daddy",
+   "title": "💬 Mama + Daddy: talk it through",
+   "hint": "A short version of the research on what helps Xyla long term, to read together. About two printed pages.",
+   "intro": "<b>The big idea:</b> between 1 and 2, the things with the strongest long-term evidence are ordinary: warm back-and-forth, books, lots of moving, sleep, iron, little or no screen time, and parents who aren’t running on empty. Products and drills sold as “brain-building” have mostly failed when tested.",
+   "tableHead": [
+    "✅ Has long-term benefit (worth our time)",
+    "⏭️ Doesn’t really matter much"
+   ],
+   "rows": [
+    [
+     "<b>Back-and-forth turns</b>: answer her points, sounds and looks, then wait. Predicted IQ and vocabulary 10 years later. <i>Moderate</i>",
+     "Counting how many words she hears or says, or comparing her word count to other toddlers. <i>Turns predict better than totals</i>"
+    ],
+    [
+     "<b>Reading together</b>, short and often, the same books again and again. <i>Strong, small effect</i>",
+     "Flashcards and quizzing (“what color is this?”). <i>No long-term benefit found</i>"
+    ],
+    [
+     "<b>Her pointing, gestures and signs</b>: build on them, they’re real language work. <i>Strong as a predictor</i>",
+     "Baby signs to make her talk sooner (keep them for fun and less frustration). <i>Weak: no speed-up in a trial</i>"
+    ],
+    [
+     "<b>Moving about 3 hours a day</b>: walking, climbing, carrying, outside in any weather. <i>Moderate</i>",
+     "Baby videos, learning apps, “Your Baby Can Read”. <i>Strong against</i>"
+    ],
+    [
+     "<b>Free play</b>: she leads, we add a nudge, not a lesson. <i>Moderate</i>",
+     "Expensive “educational” toys; boxes, pots and blocks work as well."
+    ],
+    [
+     "<b>Sleep</b> 11–14 hours in 24 (naps count), same bedtime routine. <i>Moderate</i>",
+     "Mozart or “brain” music for babies. <i>Strong against</i>"
+    ],
+    [
+     "<b>Iron-rich food every day</b>; milk no more than 2–3 cups. <i>Strong</i>",
+     "DHA supplements, toddler milks, “brain” formulas (fish twice a week instead). <i>Weak</i>"
+    ],
+    [
+     "<b>Little or no screens</b>: video calls only, no background TV, phones away. <i>Moderate</i>",
+     "“The brain window closes at 3.” <i>Contested: oversold</i>"
+    ],
+    [
+     "<b>Calm routines and limits</b>, waiting games. Self-control later in childhood is a strong predictor of adult life. <i>Strong</i>",
+     "Drilling colors, letters, numbers or characters. Every child learns colors slowly (understanding ~19 months, naming ~3 years). <i>No long-term benefit</i>"
+    ],
+    [
+     "<b>Two languages</b>: rich Mandarin at home, English at daycare. No risk to her language. <i>Strong: no harm</i>",
+     "“Bilingual makes her smarter.” <i>Contested</i>. The real benefit is the languages and her connection to family."
+    ],
+    [
+     "<b>Our own rest and mood.</b> Each of us gets real breaks. <i>Strong association</i>",
+     "How early she talks. Late talking alone is common and usually resolves."
+    ]
+   ],
+   "tableNote": "Ratings: <i>Strong</i> = many studies or trials agree · <i>Moderate</i> = consistent but mostly correlational · <i>Weak</i> = few or mixed studies · <i>Contested</i> = researchers disagree.",
+   "blocks": [
+    {
+     "icon": "🎾",
+     "title": "Back-and-forth turns, with the pause",
+     "lines": [
+      "She “serves” with a point, a sound, a look or by handing you something. You “return” it: look where she looks, name it, smile, copy her.",
+      "Then <b>pause and count to five</b> in your head so she can take her turn. The pause is the part most of us skip.",
+      "Her turn doesn’t need words. A look, a point or a sound counts. Then go again.",
+      "Not this: nonstop narrating with no gaps, quizzing, or a phone in hand while she tries to get your attention."
+     ]
+    },
+    {
+     "icon": "👨",
+     "title": "Everyday ways for Daddy",
+     "lines": [
+      "These are the same Daddy moments as in the first Big 3 card, “Back-and-forth turns”.",
+      "<b>Any language</b> is great: whatever comes naturally to Daddy, Chinese or English.",
+      "<b>Bath and dressing chat</b>: name body parts and what you’re doing (“foot, 脚脚”, “Daddy’s making coffee, 好烫哦”).",
+      "<b>One walk where she leads</b>: follow her, answer each point, wait for her reaction.",
+      "<b>The bedtime book</b> is Daddy’s.",
+      "<b>10 minutes of floor time</b>, phone in another room: follow her play, no teaching."
+     ]
+    },
+    {
+     "icon": "📚",
+     "title": "Reading together",
+     "lines": [
+      "Every day, even 5 minutes. Let her turn pages and point; name what she points at and wait.",
+      "Talk about the pictures instead of reading every word. Stopping mid-book is fine; reading the same book again and again is good."
+     ]
+    },
+    {
+     "icon": "🏃",
+     "title": "Movement",
+     "lines": [
+      "About 3 hours of moving a day, outside when possible. Her body is her strength right now.",
+      "Make it a little harder: bumpy ground, carrying things, pushing a laundry basket, climbing cushions. Stay close, and let her wobble."
+     ]
+    },
+    {
+     "icon": "🎨",
+     "title": "Early words, colors and letters don’t matter",
+     "lines": [
+      "How soon she talks, names colors, or knows letters and characters has little or no long-term benefit. Kids who learn them later catch up.",
+      "Mention colors naturally (“the red cup”), let her sort things in play, skip the quiz.",
+      "What we do watch: losing a skill she had, no pointing, or not understanding simple words. Late talking alone is common."
+     ]
+    }
+   ],
+   "link": {
+    "href": "research-12-24.html",
+    "label": "🔬 Read the full research (English): evidence ratings, stage plans, sources →"
+   },
+   "printBtn": "🖨️ Print this section"
+  }
  },
  "zh": {
   "title": "第11周",
@@ -2487,6 +2598,117 @@
     ],
     "time": "2分钟"
    }
-  ]
+  ],
+  "talk": {
+   "nav": "💬 爸妈一起聊",
+   "title": "💬 爸爸妈妈一起聊",
+   "hint": "把研究浓缩成一页半，哪些对 Xyla 长远真有用，爸妈一起看。打印出来大约两页。",
+   "intro": "<b>一句话：</b>1到2岁这一年，长期证据最硬的其实都是些平常事：有来有回的互动、一起看书、多动、睡够、补够铁、少看或不看屏幕，还有爸妈自己别被耗干。那些打着“开发大脑”旗号的产品和训练，真拿去做研究，大多没效果。",
+   "tableHead": [
+    "✅ 长远真有好处（值得花时间）",
+    "⏭️ 其实没那么重要"
+   ],
+   "rows": [
+    [
+     "<b>你来我往</b>：她指、她出声、她看你，你接住，然后等她。这能预测她10年后的智商和词汇量。<i>中等</i>",
+     "数她听了多少词、说了多少词，或者拿她跟别的孩子比词汇量。<i>来回次数比总词数更有预测力</i>"
+    ],
+    [
+     "<b>一起看书</b>，每次短一点、次数多一点，同一本反复看也很好。<i>强，效果不大但确定</i>",
+     "闪卡、考她（“这是什么颜色？”）。<i>没发现长期好处</i>"
+    ],
+    [
+     "<b>她的指认、手势和手语</b>：顺着接，这些就是在学语言。<i>强，能预测以后的语言</i>",
+     "指望学手语让她早开口（手语可以留着玩，能少点着急）。<i>弱：随机试验没发现说话更早</i>"
+    ],
+    [
+     "<b>每天动够3小时左右</b>：走、爬、搬东西，什么天气都出门。<i>中等</i>",
+     "早教视频、学习App、“宝宝也能认字”。<i>强证据表明没用</i>"
+    ],
+    [
+     "<b>自由玩</b>：她带头，大人顺手点拨一下，不上课。<i>中等</i>",
+     "贵的“益智”玩具，纸箱、锅碗、积木一样好用。"
+    ],
+    [
+     "<b>睡够</b>：一天11–14小时（含午睡），睡前流程每天一样。<i>中等</i>",
+     "给宝宝听莫扎特、“开发大脑”的音乐。<i>强证据表明没用</i>"
+    ],
+    [
+     "<b>每天吃含铁的食物</b>，奶一天别超过2–3杯。<i>强</i>",
+     "DHA补充剂、幼儿配方奶、“益智”奶粉（每周吃两次鱼就够）。<i>弱</i>"
+    ],
+    [
+     "<b>少看或不看屏幕</b>：只视频通话，不开背景电视，手机收起来。<i>中等</i>",
+     "“三岁前大脑窗口就关了”。<i>有争议：说得太夸张</i>"
+    ],
+    [
+     "<b>作息稳定、规矩温和</b>，玩点等一等的游戏。童年的自控力很能预测成年后的生活。<i>强</i>",
+     "早早教颜色、字母、数字、认字。每个孩子学颜色都慢（19个月左右开始听懂，3岁左右才说得准）。<i>没有长期好处</i>"
+    ],
+    [
+     "<b>两种语言</b>：在家多说中文，英文交给托班。不会耽误语言发展。<i>强：没有坏处</i>",
+     "“双语让孩子更聪明”。<i>有争议</i>。真正的好处是多会一门语言，还能跟家里人亲。"
+    ],
+    [
+     "<b>爸妈自己的休息和心情</b>，两个人都要有真正歇口气的时候。<i>强相关</i>",
+     "她多早开口。单纯说话晚很常见，多数会自己赶上。"
+    ]
+   ],
+   "tableNote": "证据等级：<i>强</i> = 很多研究或试验结论一致 · <i>中等</i> = 结论一致但多是相关性研究 · <i>弱</i> = 研究少或结果不一 · <i>有争议</i> = 专家意见不一。",
+   "blocks": [
+    {
+     "icon": "🎾",
+     "title": "你来我往，记得停一停",
+     "lines": [
+      "她“发球”：指一下、出个声、看你一眼，或者递东西给你。你“接球”：看她看的东西，说出来，笑一笑，学她做。",
+      "然后<b>心里数五下</b>，等她接话。大人最容易省掉的就是这一停。",
+      "她接话不用说词，看一眼、指一下、出个声都算。接着再来一轮。",
+      "别这样：一刻不停地解说不留空、考她，或者她找你的时候你在刷手机。"
+     ]
+    },
+    {
+     "icon": "👨",
+     "title": "爸爸每天可以这样聊",
+     "lines": [
+      "跟上面第一张“你来我往”卡片里的“爸爸看这里”是同一套。",
+      "<b>说什么语言都行</b>，爸爸哪种顺口就说哪种，中文英文都好。",
+      "<b>洗澡、穿衣时聊</b>：说身体部位、说你在干嘛（“脚脚，foot”，“爸爸在冲咖啡，好烫哦”）。",
+      "<b>每天散步一次，让她带路</b>：跟着她，她指什么你接什么，等她反应。",
+      "<b>睡前那本书归爸爸。</b>",
+      "<b>趴地上陪她10分钟</b>，手机放到别的屋：跟着她玩，不用教。"
+     ]
+    },
+    {
+     "icon": "📚",
+     "title": "一起看书",
+     "lines": [
+      "每天都看，五分钟也行。让她自己翻页、自己指，她指什么你说什么，然后等她。",
+      "聊图画就好，不用一字一句念完。看一半不看了没关系，同一本翻来覆去看反而好。"
+     ]
+    },
+    {
+     "icon": "🏃",
+     "title": "大运动",
+     "lines": [
+      "每天动够3小时左右，能出门就出门。现在大运动是她的强项。",
+      "加点难度：走坑洼不平的地、手里拿着东西走、推洗衣篮、爬靠垫。大人在旁边护着，让她晃一晃。"
+     ]
+    },
+    {
+     "icon": "🎨",
+     "title": "早开口、认颜色、认字，都不急",
+     "lines": [
+      "多早说话、多早认颜色、认字母认汉字，长远看几乎没差别，晚学的孩子会追上来。",
+      "颜色平时顺嘴带一句（“红色的杯子”），让她玩的时候自己分一分，别考她。",
+      "真正要留意的是：会的本事退回去了、不会用手指、简单的话听不懂。单纯说话晚很常见。"
+     ]
+    }
+   ],
+   "link": {
+    "href": "research-12-24.html",
+    "label": "🔬 完整研究（英文）：证据等级、分阶段计划、文献来源 →"
+   },
+   "printBtn": "🖨️ 打印这一部分"
+  }
  }
 }

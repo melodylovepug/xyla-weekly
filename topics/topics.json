@@ -50,5 +50,21 @@
    "title": "上托班第一天",
    "tagline": "打包贴名清单、表格、倒计时、给老师的宝宝卡、怎么告别"
   }
+ },
+ {
+  "id": "research-12-24",
+  "file": "research-12-24.html",
+  "emoji": "🔬",
+  "weeks": [
+   "week-11"
+  ],
+  "en": {
+   "title": "Research: the second year (12–24 months)",
+   "tagline": "Research record, Nov 26, 2026 · what has long-term benefit, evidence ratings, stage plans, daily rhythm, ~50 sources."
+  },
+  "zh": {
+   "title": "研究记录：1–2岁发育计划（英文）",
+   "tagline": "2026年11月26日的研究记录 · 哪些真有长期好处、证据强弱、分阶段计划、作息，约50个来源。仅英文版。"
+  }
  }
 ]
