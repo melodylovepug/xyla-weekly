@@ -191,6 +191,89 @@
           }
         ]
       }
+    },
+    {
+      "id": "beef-potato-patties",
+      "emoji": "🥔",
+      "file": "recipes/beef-potato-patties.html",
+      "en": {
+        "title": "Beef Potato Patties",
+        "tagline": "Soft baked patties of ground beef, potato, and carrot, cut into strips for self-feeding.",
+        "intro": "A soft baked patty for Xyla at about 1 year old. The potato and carrot are boiled until soft, then mixed with raw ground beef and a little starch, and baked until the beef is fully cooked.",
+        "sections": [
+          {
+            "title": "Ingredients (one small batch)",
+            "items": [
+              "Ground beef 150–200 g",
+              "1 small potato (about 150 g)",
+              "1 small carrot (about 80–100 g)",
+              "10 g starch (cornstarch or potato starch)"
+            ],
+            "text": "These amounts are a suggested batch that works with 10 g starch. The potato and carrot amounts can flex a little; if the mix feels wet after mashing, drain or blot it well before shaping."
+          },
+          {
+            "title": "Method",
+            "steps": [
+              "Peel the potato and carrot if the skin is thick, cut into chunks, and boil until soft. Drain well, then mash.",
+              "Mix the mash with the raw ground beef and 10 g starch until evenly combined. Do not add salt.",
+              "Heat the oven to 400°F (200°C). Line a baking sheet with parchment paper, or lightly oil the pan.",
+              "Shape into small, palm-sized patties about 1.5 cm thick.",
+              "Bake at 400°F (200°C) for about 15–20 minutes, flipping halfway through. Start checking at 15 minutes. The center should no longer be pink and should reach 160°F (71°C). Thinner patties may be done sooner.",
+              "Let them cool until just warm, then cut into strips or small pieces she can hold."
+            ]
+          },
+          {
+            "title": "Baby tips",
+            "kind": "tips",
+            "items": [
+              "No added salt.",
+              "Cut into strips or small pieces the size she can hold.",
+              "The center must no longer be pink. Ground beef is safely cooked at 160°F (71°C). If you have a food thermometer, check from the side into the center.",
+              "Beef is a good source of iron and zinc, which matter at this age. Carrot adds vitamin A.",
+              "Store in the fridge for 3 days, or freeze for about 1 month. Reheat until steaming hot (165°F / 74°C)."
+            ]
+          }
+        ]
+      },
+      "zh": {
+        "title": "牛肉土豆饼",
+        "tagline": "牛肉末加煮软的土豆和胡萝卜，烤成软软的小饼，切成条，方便自己抓着吃。",
+        "intro": "给大约 1 岁的宝宝吃的软饼。先把土豆和胡萝卜煮软，再和生牛肉末、少量淀粉拌匀，送进烤箱烤到牛肉完全熟透。",
+        "sections": [
+          {
+            "title": "用料（一小份）",
+            "items": [
+              "牛肉末 150–200 克",
+              "小土豆 1 个（约 150 克）",
+              "小胡萝卜 1 根（约 80–100 克）",
+              "淀粉 10 克（玉米淀粉或土豆淀粉都可以）"
+            ],
+            "text": "这是按 10 克淀粉来配的一份参考用量。土豆和胡萝卜可以略多或略少；如果压泥后还是偏湿，先沥干或吸掉多余水分再捏饼。"
+          },
+          {
+            "title": "做法",
+            "steps": [
+              "土豆和胡萝卜如果皮厚就削掉，切块，煮到软。沥干水分，再压成泥。",
+              "把菜泥、生牛肉末和 10 克淀粉拌匀。不要加盐。",
+              "烤箱预热到 400°F（约 200°C）。烤盘铺一层烘焙纸，或者刷一层薄油。",
+              "捏成宝宝手掌大小的小饼，大约 1.5 厘米厚。",
+              "400°F（约 200°C）烤大约 15–20 分钟，中途翻一次面。从 15 分钟开始查看。中间不能再是粉红色，内部要到 160°F（71°C）。饼如果更薄，可能会更早熟。",
+              "晾到微温，再切成条，或切成她能握住的小块。"
+            ]
+          },
+          {
+            "title": "给宝宝吃的小提示",
+            "kind": "tips",
+            "items": [
+              "不要额外加盐。",
+              "切成条，或切成她能握住的小块。",
+              "中间不能再是粉红色。牛肉末要烤到 160°F（71°C）才算熟透。如果有食物温度计，从侧面插到饼的中心来测。",
+              "牛肉能提供铁和锌，一岁左右正需要；胡萝卜有维生素 A。",
+              "冰箱可以放 3 天，冷冻大约 1 个月。再加热时要热到冒蒸汽（165°F / 74°C）。"
+            ]
+          }
+        ]
+      }
     }
   ]
 }
