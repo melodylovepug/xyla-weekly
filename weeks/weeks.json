@@ -112,5 +112,24 @@
    "dates": "2026年11月16日–22日",
    "tagline": "把“指”变成话 · 先看再试 · 小敞口杯 · 读书短而多 · 新手语：还要"
   }
+ },
+ {
+  "id": "week-11",
+  "file": "week-11.html",
+  "emoji": "🎾",
+  "start": "2026-11-30",
+  "end": "2026-12-06",
+  "en": {
+   "title": "Week 11",
+   "age": "13 months",
+   "dates": "Nov 30 – Dec 6, 2026",
+   "tagline": "Back-and-forth turns (Daddy too) · read together every day · harder movement play"
+  },
+  "zh": {
+   "title": "第11周",
+   "age": "13个月",
+   "dates": "2026年11月30日–12月6日",
+   "tagline": "你来我往（爸爸也来）· 每天一起读书 · 大运动升级"
+  }
  }
 ]
