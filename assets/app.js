@@ -834,7 +834,7 @@
   }
   function recipeCardsHTML(list) {
     return (list || []).map(function (x) {
-      var c = x[lang] || x.en || {};
+      var c = x.zh || x.en || {};
       return '<a class="card" href="' + esc(recipeHref(x)) + '"><span class="e">' + esc(x.emoji || '🍳') + '</span><div><b>' + esc(c.title) + '</b><span>' + esc(c.tagline || '') + '</span></div></a>';
     }).join('');
   }
