@@ -365,6 +365,101 @@
           }
         ]
       }
+    },
+    {
+      "id": "baby-waffles",
+      "emoji": "🧇",
+      "file": "recipes/baby-waffles.html",
+      "en": {
+        "title": "Baby Banana Blueberry Beef Waffles",
+        "tagline": "Soft waffles with banana, blueberry, and cooked ground beef, cut into strips she can hold.",
+        "intro": "A waffle Melody made for Xyla at about 13 months. This is her own recipe. Use a waffle maker, 3 minutes for each waffle. No sugar and no salt.",
+        "sections": [
+          {
+            "title": "Ingredients (one batch)",
+            "items": [
+              "½ ripe banana (about 55 g)",
+              "Blueberries 35 g",
+              "Cooked ground beef 45 g",
+              "1 egg",
+              "Whole-milk Greek yogurt 40 g",
+              "Cake flour 35 g",
+              "Cornstarch 10 g",
+              "Unsalted butter 2 tsp (about 9 g)",
+              "Baking powder ¼ tsp",
+              "Milk or formula 5–15 ml, added as needed for batter consistency"
+            ],
+            "text": "No sugar and no salt. The milk or formula is only to thin the batter if it is too thick."
+          },
+          {
+            "title": "Method",
+            "steps": [
+              "Mash the banana.",
+              "Mix in the egg, yogurt, and melted butter.",
+              "Add the flour, cornstarch, and baking powder, and mix just until combined.",
+              "Fold in the cooked ground beef and the blueberries. Lightly crush or halve the blueberries.",
+              "Add milk or formula a little at a time until it is a thick but scoopable batter.",
+              "Preheat the waffle maker. Cook each waffle for 3 minutes, until set and lightly golden.",
+              "Let them cool until just warm, then cut into strips she can hold."
+            ]
+          },
+          {
+            "title": "Baby tips",
+            "kind": "tips",
+            "items": [
+              "No sugar and no salt.",
+              "This recipe has egg, dairy, and wheat.",
+              "The beef must already be fully cooked before you mix it in.",
+              "Store leftovers in the fridge for 3 to 4 days, or freeze. Reheat until hot."
+            ]
+          }
+        ]
+      },
+      "zh": {
+        "title": "宝宝华夫饼",
+        "tagline": "香蕉、蓝莓和熟牛肉末做的软华夫饼，切成条，方便自己抓着吃。",
+        "intro": "这是 Melody 自己给大约 13 个月的 Xyla 做的配方。用华夫饼机，每个烤 3 分钟。不加糖，不加盐。",
+        "sections": [
+          {
+            "title": "用料（一份）",
+            "items": [
+              "熟香蕉 ½ 根（约 55 克）",
+              "蓝莓 35 克",
+              "熟牛肉末 45 克",
+              "鸡蛋 1 个",
+              "全脂希腊酸奶（whole-milk Greek yogurt）40 克",
+              "低筋面粉 35 克",
+              "玉米淀粉 10 克",
+              "无盐黄油 2 茶匙（约 9 克）",
+              "泡打粉 ¼ 茶匙",
+              "牛奶或配方奶 5–15 毫升，按面糊浓稠度按需加"
+            ],
+            "text": "不加糖，不加盐。牛奶或配方奶只是用来把面糊调到合适的浓稠度。"
+          },
+          {
+            "title": "做法",
+            "steps": [
+              "把香蕉压成泥。",
+              "加入鸡蛋、酸奶和融化的黄油，拌匀。",
+              "加入低筋面粉、玉米淀粉和泡打粉，搅拌到刚刚混合均匀即可。",
+              "拌入熟牛肉末和蓝莓。蓝莓轻轻压碎，或对半切开。",
+              "一点点加入牛奶或配方奶，调到面糊浓稠但能舀起来。",
+              "华夫饼机预热。每个烤 3 分钟，直到定型、表面微微金黄。",
+              "晾到微温，再切成条，方便她自己抓着吃。"
+            ]
+          },
+          {
+            "title": "给宝宝吃的小提示",
+            "kind": "tips",
+            "items": [
+              "不加糖，不加盐。",
+              "这道菜含鸡蛋、奶和小麦。",
+              "牛肉末必须事先完全熟透，再拌进去。",
+              "冰箱可以放 3 到 4 天，也可以冷冻。再加热时要热透。"
+            ]
+          }
+        ]
+      }
     }
   ]
 }
