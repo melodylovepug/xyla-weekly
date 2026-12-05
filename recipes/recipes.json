@@ -280,18 +280,10 @@
       "emoji": "🍗",
       "file": "recipes/tofu-chicken-sticks.html",
       "en": {
-        "title": "Baby Tofu & Chicken Sticks",
-        "tagline": "Soft pan-fried tofu and chicken sticks, cut into finger-length strips she can hold. Served without skewers.",
-        "intro": "A soft pan-fried stick for Xyla at about 13 months. This is adapted from the Xiaohongshu note 宝宝辅食|宝宝版豆腐鸡肉棒 by 大丸子 (http://xhslink.com/o/3Gc2zJVYX3e). Our changes for her are written out below.",
+        "title": "Baked Tofu Chicken Bites",
+        "tagline": "Soft tofu and chicken bites baked in a muffin mold, then cut into pieces she can hold. No seasonings.",
+        "intro": "A soft baked bite for Xyla at about 13 months. This is a simplified oven version of the Xiaohongshu note 宝宝辅食|宝宝版豆腐鸡肉棒 by 大丸子 (http://xhslink.com/o/3Gc2zJVYX3e). The original is pan-fried, served on skewers, and uses soy sauce. This version uses no seasonings, and is baked in a mold.",
         "sections": [
-          {
-            "title": "Our changes for Xyla (13 months)",
-            "items": [
-              "The original uses baby soy sauce, vegetarian oyster sauce, and a spoon of soy sauce plus hot water at the end. We skip regular soy sauce and oyster sauce, because they are too salty for babies under 2. A few drops of low-sodium or baby soy sauce is enough, or leave it out. Do not add salt. Finish with plain hot water, not soy sauce.",
-              "The original is served on bamboo skewers. We serve them without the skewers, because skewers are a choking and poking risk at this age. Cut into finger-length strips she can hold.",
-              "The original note did not give cook times or a temperature. We do not use a set number of minutes. Cook on medium-low heat until both sides are golden, then add a splash of plain hot water, cover, and cook until the liquid is almost gone, turning twice. Check that the center is no longer pink and reaches 165°F (74°C)."
-            ]
-          },
           {
             "title": "Ingredients (one small batch)",
             "items": [
@@ -299,52 +291,42 @@
               "Chicken breast 200 g (chicken thigh is also fine)",
               "Baby bok choy (小油菜), a small handful, blanched",
               "1 small onion",
-              "15 g starch (cornstarch or potato starch)",
-              "A little oil for the pan"
+              "15 g starch (cornstarch or potato starch), used as a binder, not a seasoning",
+              "A little oil to lightly grease the mold"
             ],
-            "text": "If you want a little flavor, a few drops of low-sodium or baby soy sauce is enough, or leave it out. Do not add regular soy sauce, oyster sauce, or salt."
+            "text": "No seasonings. Do not add soy sauce, oyster sauce, or salt."
           },
           {
             "title": "Method",
             "steps": [
               "Trim the fat and membrane off the chicken, cut it into pieces, and blend it to a purée.",
-              "Blanch the baby bok choy and chop it finely. Chop the onion and fry it with a little oil in a non-stick pan until golden.",
-              "In a bowl, mix the chicken purée, crumbled tofu, chopped greens, and fried onion.",
-              "Add the starch. If you use seasoning, add only a few drops of low-sodium or baby soy sauce, or none. Do not add salt.",
+              "Blanch the baby bok choy and chop it finely. Finely chop the onion. A quick sauté of the onion in a little oil is optional.",
+              "In a bowl, mix the chicken purée, crumbled tofu, chopped greens, onion, and starch.",
               "Stir in one direction until the mix is very sticky.",
-              "Lightly oil the pan and your hands. Shape into small sticks or patties; keep them small, not too big.",
-              "Pan-fry on medium-low heat until both sides are golden. The original note did not give a cook time, so go by color and doneness, not a set number of minutes.",
-              "Add a splash of plain hot water (no soy sauce), cover, and cook until the liquid is almost gone, turning twice so both sides color evenly.",
-              "Check that the center is no longer pink and reaches 165°F (74°C). Let them cool until just warm, then cut into finger-length strips she can hold. Serve without the bamboo skewers."
+              "Lightly oil a silicone muffin mold, or another small mold of a similar size. Fill the mold with the mix.",
+              "Bake at 400°F (205°C) for 20 minutes.",
+              "Check that the center is no longer pink and reaches 165°F (74°C). If it is not there yet, bake a few more minutes.",
+              "Let them cool until just warm, pop them out of the mold, and cut into pieces she can hold."
             ]
           },
           {
             "title": "Baby tips",
             "kind": "tips",
             "items": [
-              "This version skips regular soy sauce and oyster sauce, because they are too salty for babies under 2. Use a few drops of low-sodium or baby soy sauce at most, or none. No added salt.",
-              "Serve without the bamboo skewers. They are a choking and poking risk at this age. Cut into finger-length strips she can hold.",
-              "The original note did not give cook times. Cook until both sides are golden and the center is no longer pink. Chicken is safely cooked at 165°F (74°C). If you have a food thermometer, check from the side into the center.",
-              "Puréed chicken stays tender, not dry. Keep the sticks small, and stir the mix in one direction until it is very sticky.",
-              "This recipe has soy (from the tofu, and from soy sauce if you use it).",
+              "No seasonings: no soy sauce, no oyster sauce, and no salt. The starch is only a binder, to help the mix hold together.",
+              "Bake at 400°F (205°C) for 20 minutes. The center must no longer be pink. Chicken is safely cooked at 165°F (74°C). If you have a food thermometer, check from the side into the center. If it is not there yet, bake a few more minutes.",
+              "Puréed chicken stays tender, not dry. Stir the mix in one direction until it is very sticky.",
+              "This recipe has soy (from the tofu).",
               "Store leftovers in the fridge for 3 to 4 days, or freeze in a sealed bag. Don't keep them frozen too long. USDA says frozen leftovers stay safe and are best quality within about 3 to 4 months. Reheat until steaming hot (165°F / 74°C)."
             ]
           }
         ]
       },
       "zh": {
-        "title": "宝宝豆腐鸡肉棒",
-        "tagline": "豆腐和鸡肉做成软软的小棒，切成手指长的条，方便自己抓着吃。不要用竹签。",
-        "intro": "给大约 13 个月的宝宝吃的软棒。改编自小红书笔记「宝宝辅食|宝宝版豆腐鸡肉棒」，作者是大丸子（http://xhslink.com/o/3Gc2zJVYX3e）。下面写的是我们给她改过的地方。",
+        "title": "宝宝豆腐鸡肉小饼（模具烤）",
+        "tagline": "豆腐和鸡肉放进模具，烤箱烤成软软的小饼，再切成她能握住的小块。不加任何调料。",
+        "intro": "给大约 13 个月的宝宝吃的软饼。这是从大丸子的小红书笔记「宝宝辅食|宝宝版豆腐鸡肉棒」简化来的烤箱版（http://xhslink.com/o/3Gc2zJVYX3e）。原做法是煎的，穿竹签，还放了酱油。这版不加任何调料，放进模具用烤箱烤。",
         "sections": [
-          {
-            "title": "我们给 Xyla（13 个月）改的地方",
-            "items": [
-              "原做法用了宝宝酱油、素蚝油，最后还加一勺酱油和热水。我们不加普通酱油和蚝油，因为对两岁以下的宝宝来说太咸。最多放几滴低钠或宝宝酱油，也可以完全不加。不要加盐。最后只用清水，不加酱油。",
-              "原做法是穿在竹签上吃。我们不用竹签，因为这个年龄有卡住喉咙或戳到的风险。晾温后切成手指长的条，让她自己抓着吃。",
-              "原笔记没有写时间和温度。我们也不用固定的分钟数。中小火煎到两面金黄，再加一点清水，盖上盖子焖到汤汁快干，中途翻两次面。中间不能再是粉红色，内部要到 165°F（74°C）。"
-            ]
-          },
           {
             "title": "用料（一小份）",
             "items": [
@@ -352,34 +334,32 @@
               "鸡胸肉 200 克（鸡腿肉也可以）",
               "小油菜一小把，焯水",
               "洋葱 1 个小的",
-              "淀粉 15 克（玉米淀粉或土豆淀粉都可以）",
-              "少许油，用来煎"
+              "淀粉 15 克（玉米淀粉或土豆淀粉都可以），用来帮助定型，不是调料",
+              "少许油，用来给模具刷一层薄油"
             ],
-            "text": "如果想带一点味道，最多放几滴低钠或宝宝酱油，也可以完全不加。不要放普通酱油、蚝油或盐。"
+            "text": "不加任何调料。不要放酱油、蚝油或盐。"
           },
           {
             "title": "做法",
             "steps": [
               "鸡胸肉去掉肥肉和筋膜，切块，打成泥。",
-              "小油菜焯水，切碎。洋葱切碎，在不粘锅里放少许油，炒到金黄。",
-              "把鸡肉泥、捏碎的豆腐、切碎的青菜和炒好的洋葱放进碗里拌匀。",
-              "加入淀粉。如果要调味，最多加几滴低钠或宝宝酱油，也可以不加。不要加盐。",
+              "小油菜焯水，切碎。洋葱切碎。如果愿意，可以用少许油把洋葱快速炒一下，这一步也可以省略。",
+              "把鸡肉泥、捏碎的豆腐、切碎的青菜、洋葱和淀粉放进碗里拌匀。",
               "朝着一个方向搅拌，直到很黏。",
-              "锅里和手上都抹一点油。捏成小小的棒或小饼，不要太大。",
-              "中小火煎到两面金黄。原笔记没有写时间，所以看颜色和熟度，不要按固定的分钟数来。",
-              "加一点清水（不要加酱油），盖上盖子焖到汤汁快干，中途翻两次面，让两面颜色均匀。",
-              "确认中间不再是粉红色，内部到 165°F（74°C）。晾到微温，再切成手指长的条，让她自己抓着吃。不要用竹签。"
+              "硅胶玛芬模具（或差不多大小的小模具）刷一层薄油，把馅料填进去。",
+              "烤箱 400°F（205°C）烤 20 分钟。",
+              "确认中间不再是粉红色，内部到 165°F（74°C）。如果还没到，再烤几分钟。",
+              "晾到微温，从模具里取出来，再切成她能握住的小块。"
             ]
           },
           {
             "title": "给宝宝吃的小提示",
             "kind": "tips",
             "items": [
-              "这版不加普通酱油和蚝油，因为对两岁以下的宝宝来说太咸。最多用几滴低钠或宝宝酱油，也可以完全不加。不要额外加盐。",
-              "不要用竹签。这个年龄有卡住喉咙或戳到的风险。切成手指长的条，让她自己抓着吃。",
-              "原笔记没有写时间。煎到两面金黄，中间不能再是粉红色。鸡肉要到 165°F（74°C）才算熟透。如果有食物温度计，从侧面插到中心来测。",
-              "鸡肉打成泥以后不会柴。小棒要做得小一些，馅料朝一个方向搅到很黏。",
-              "这道菜含大豆（豆腐，如果用了酱油也有）。",
+              "不加任何调料：不要放酱油、蚝油或盐。淀粉只是帮助定型，不是调料。",
+              "烤箱 400°F（205°C）烤 20 分钟。中间不能再是粉红色。鸡肉要到 165°F（74°C）才算熟透。如果有食物温度计，从侧面插到中心来测。如果还没到，再烤几分钟。",
+              "鸡肉打成泥以后不会柴。馅料朝一个方向搅到很黏。",
+              "这道菜含大豆（来自豆腐）。",
               "冰箱可以放 3 到 4 天，或装进密封袋冷冻。不要冻太久。美国农业部（USDA）说，冷冻剩菜一直是安全的，品质最好在大约 3 到 4 个月之内吃完。再加热时要热到冒蒸汽（165°F / 74°C）。"
             ]
           }
