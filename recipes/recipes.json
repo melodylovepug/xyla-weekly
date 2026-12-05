@@ -281,7 +281,7 @@
       "file": "recipes/tofu-chicken-sticks.html",
       "en": {
         "title": "Baked Tofu Chicken Bites",
-        "tagline": "Soft tofu and chicken bites blended with any one vegetable, baked in a muffin mold, then cut into pieces she can hold. No seasonings.",
+        "tagline": "Soft tofu and chicken bites blended with any one vegetable, baked in a muffin mold, then cooled and frozen. No seasonings.",
         "intro": "A soft baked bite for Xyla at about 13 months. This is a simplified oven version of the Xiaohongshu note 宝宝辅食|宝宝版豆腐鸡肉棒 by 大丸子 (http://xhslink.com/o/3Gc2zJVYX3e). The original is pan-fried, served on skewers, and uses soy sauce and onion. This version uses no seasonings and no onion, blends everything together, and is baked in a mold.",
         "sections": [
           {
@@ -300,9 +300,8 @@
             "steps": [
               "Trim the fat and membrane off the chicken and cut it into pieces. Put the chicken, firm tofu, the vegetable, and the starch into a blender or food processor together, and blend into a paste.",
               "Lightly oil a silicone muffin mold, or another small mold of a similar size. Fill the mold with the paste.",
-              "Bake at 400°F (205°C) for 20 minutes.",
-              "Check that the center is no longer pink and reaches 165°F (74°C). If it is not there yet, bake a few more minutes.",
-              "Let them cool until just warm, pop them out of the mold, and cut into pieces she can hold."
+              "Bake at 400°F (205°C) for 25 minutes.",
+              "Let them cool, then freeze in a sealed bag or container."
             ]
           },
           {
@@ -311,16 +310,17 @@
             "items": [
               "No seasonings: no soy sauce, no oyster sauce, and no salt. The starch is only a binder, to help the mix hold together.",
               "Use any one vegetable, a small handful. Hard vegetables like carrot can be steamed or blanched first, or grated.",
-              "Bake at 400°F (205°C) for 20 minutes. The center must no longer be pink. Chicken is safely cooked at 165°F (74°C). If you have a food thermometer, check from the side into the center. If it is not there yet, bake a few more minutes.",
+              "If you check, a cooked center is no longer pink and reaches 165°F (74°C).",
+              "When serving, reheat until hot, then cut into pieces she can hold.",
               "This recipe has soy (from the tofu).",
-              "Store leftovers in the fridge for 3 to 4 days, or freeze in a sealed bag. Don't keep them frozen too long. USDA says frozen leftovers stay safe and are best quality within about 3 to 4 months. Reheat until steaming hot (165°F / 74°C)."
+              "Don't keep them frozen too long. USDA says frozen leftovers stay safe and are best quality within about 3 to 4 months. Reheat until steaming hot (165°F / 74°C)."
             ]
           }
         ]
       },
       "zh": {
         "title": "宝宝豆腐鸡肉小饼（模具烤）",
-        "tagline": "豆腐、鸡肉和任意一种蔬菜一起打碎，放进模具烤成软软的小饼，再切成她能握住的小块。不加任何调料。",
+        "tagline": "豆腐、鸡肉和任意一种蔬菜一起打碎，放进模具烤成软软的小饼，晾凉后冷冻。不加任何调料。",
         "intro": "给大约 13 个月的宝宝吃的软饼。这是从大丸子的小红书笔记「宝宝辅食|宝宝版豆腐鸡肉棒」简化来的烤箱版（http://xhslink.com/o/3Gc2zJVYX3e）。原做法是煎的，穿竹签，还放了酱油和洋葱。这版不加任何调料，也不放洋葱，所有材料一起打碎，放进模具用烤箱烤。",
         "sections": [
           {
@@ -339,9 +339,8 @@
             "steps": [
               "鸡胸肉去掉肥肉和筋膜，切成块。把鸡肉、老豆腐、蔬菜和淀粉一起放进搅拌机或料理机，打成泥。",
               "硅胶玛芬模具（或差不多大小的小模具）刷一层薄油，把泥填进去。",
-              "烤箱 400°F（205°C）烤 20 分钟。",
-              "确认中间不再是粉红色，内部到 165°F（74°C）。如果还没到，再烤几分钟。",
-              "晾到微温，从模具里取出来，再切成她能握住的小块。"
+              "烤箱 400°F（205°C）烤 25 分钟。",
+              "晾凉后，装进密封袋或密封盒冷冻。"
             ]
           },
           {
@@ -350,9 +349,10 @@
             "items": [
               "不加任何调料：不要放酱油、蚝油或盐。淀粉只是帮助定型，不是调料。",
               "用任意一种蔬菜，一小把就够。比较硬的蔬菜，比如胡萝卜，可以先蒸或焯一下，或擦成丝。",
-              "烤箱 400°F（205°C）烤 20 分钟。中间不能再是粉红色。鸡肉要到 165°F（74°C）才算熟透。如果有食物温度计，从侧面插到中心来测。如果还没到，再烤几分钟。",
+              "如果要检查，熟透的中心不再是粉红色，内部到 165°F（74°C）。",
+              "吃的时候热透，再切成她能握住的小块。",
               "这道菜含大豆（来自豆腐）。",
-              "冰箱可以放 3 到 4 天，或装进密封袋冷冻。不要冻太久。美国农业部（USDA）说，冷冻剩菜一直是安全的，品质最好在大约 3 到 4 个月之内吃完。再加热时要热到冒蒸汽（165°F / 74°C）。"
+              "不要冻太久。美国农业部（USDA）说，冷冻剩菜一直是安全的，品质最好在大约 3 到 4 个月之内吃完。再加热时要热到冒蒸汽（165°F / 74°C）。"
             ]
           }
         ]
