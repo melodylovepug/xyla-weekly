@@ -272,7 +272,7 @@
       "emoji": "🍗",
       "file": "recipes/tofu-chicken-sticks.html",
       "en": {
-        "title": "Baked Tofu Chicken Bites",
+        "title": "Tofu Chicken",
         "tagline": "Soft tofu and chicken bites blended with any one vegetable, baked in a muffin mold, then cooled and frozen. No seasonings.",
         "intro": "A soft baked bite for Xyla at about 13 months. This is a simplified oven version of the Xiaohongshu note 宝宝辅食|宝宝版豆腐鸡肉棒 by 大丸子 (http://xhslink.com/o/3Gc2zJVYX3e). The original is pan-fried, served on skewers, and uses soy sauce and onion. This version uses no seasonings and no onion, blends everything together, and is baked in a mold.",
         "sections": [
@@ -292,7 +292,7 @@
             "steps": [
               "Trim the fat and membrane off the chicken and cut it into pieces. Put the chicken, firm tofu, the vegetable, and the starch into a blender or food processor together, and blend into a paste.",
               "Lightly oil a silicone muffin mold, or another small mold of a similar size. Fill the mold with the paste.",
-              "Bake at 400°F (205°C) for 25 minutes.",
+              "Bake at 375°F (about 190°C) for 25 minutes.",
               "Let them cool, then freeze in a sealed bag or container."
             ]
           },
@@ -311,7 +311,7 @@
         ]
       },
       "zh": {
-        "title": "宝宝豆腐鸡肉小饼（模具烤）",
+        "title": "豆腐鸡肉",
         "tagline": "豆腐、鸡肉和任意一种蔬菜一起打碎，放进模具烤成软软的小饼，晾凉后冷冻。不加任何调料。",
         "intro": "给大约 13 个月的宝宝吃的软饼。这是从大丸子的小红书笔记「宝宝辅食|宝宝版豆腐鸡肉棒」简化来的烤箱版（http://xhslink.com/o/3Gc2zJVYX3e）。原做法是煎的，穿竹签，还放了酱油和洋葱。这版不加任何调料，也不放洋葱，所有材料一起打碎，放进模具用烤箱烤。",
         "sections": [
@@ -331,7 +331,7 @@
             "steps": [
               "鸡胸肉去掉肥肉和筋膜，切成块。把鸡肉、老豆腐、蔬菜和淀粉一起放进搅拌机或料理机，打成泥。",
               "硅胶玛芬模具（或差不多大小的小模具）刷一层薄油，把泥填进去。",
-              "烤箱 400°F（205°C）烤 25 分钟。",
+              "烤箱 375°F（约 190°C）烤 25 分钟。",
               "晾凉后，装进密封袋或密封盒冷冻。"
             ]
           },
