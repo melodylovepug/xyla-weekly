@@ -198,22 +198,22 @@
       "file": "recipes/beef-potato-patties.html",
       "en": {
         "title": "Beef Potato Patties",
-        "tagline": "Soft patties of ground beef, potato, and carrot, baked in a mold.",
-        "intro": "A soft baked patty for Xyla at about 1 year old. The potato and carrot are boiled until soft, then mixed with raw ground beef and a little starch, and baked until the beef is fully cooked.",
+        "tagline": "Soft patties of ground beef, potato, and a vegetable, baked in a mold.",
+        "intro": "A soft baked patty for Xyla at about 1 year old. The potato and vegetable are boiled until soft, then mixed with raw ground beef and a little starch, and baked until the beef is fully cooked.",
         "sections": [
           {
             "title": "Ingredients (one small batch)",
             "items": [
               "Ground beef 150–200 g",
               "1 small potato (about 150 g)",
-              "1 small carrot (about 80–100 g)",
+              "Carrot or any one vegetable 80–100 g",
               "10 g starch"
             ]
           },
           {
             "title": "Method",
             "steps": [
-              "Peel the potato and carrot, cut into chunks, boil until soft, and mash.",
+              "Cut the potato and vegetable into chunks (peel if needed), boil until soft, and mash.",
               "Add the raw ground beef and the starch and mix evenly. No seasonings.",
               "Fill a lightly oiled silicone mold and bake at 375°F (about 190°C) for 25 minutes.",
               "Let them cool, then take them out of the mold."
@@ -225,7 +225,7 @@
             "items": [
               "No seasonings.",
               "If you check, a cooked center is no longer pink and reaches 160°F (71°C).",
-              "Beef is a good source of iron and zinc, which matter at this age. Carrot adds vitamin A.",
+              "Beef is a good source of iron and zinc, which matter at this age. You can switch up the vegetable often.",
               "Store in the fridge for 3 days, or freeze for about 1 month. Reheat until steaming hot (165°F / 74°C)."
             ]
           }
@@ -233,22 +233,22 @@
       },
       "zh": {
         "title": "牛肉土豆饼",
-        "tagline": "牛肉末加煮软的土豆和胡萝卜，放进模具烤成软软的小饼。",
-        "intro": "给大约 1 岁的宝宝吃的软饼。先把土豆和胡萝卜煮软，再和生牛肉末、少量淀粉拌匀，送进烤箱烤到牛肉完全熟透。",
+        "tagline": "牛肉末加煮软的土豆和蔬菜，放进模具烤成软软的小饼。",
+        "intro": "给大约 1 岁的宝宝吃的软饼。先把土豆和蔬菜煮软，再和生牛肉末、少量淀粉拌匀，送进烤箱烤到牛肉完全熟透。",
         "sections": [
           {
             "title": "用料（一小份）",
             "items": [
               "牛肉末 150–200 克",
               "小土豆 1 个（约 150 克）",
-              "小胡萝卜 1 根（约 80–100 克）",
+              "胡萝卜或任何一种蔬菜 80–100 克",
               "淀粉 10 克"
             ]
           },
           {
             "title": "做法",
             "steps": [
-              "土豆和胡萝卜去皮切块，煮软，压成泥。",
+              "土豆和蔬菜切块（需要的话去皮），煮软，压成泥。",
               "加入生牛肉末和淀粉拌匀，不放任何调料。",
               "填进刷了油的硅胶模具，烤箱 375°F（约 190°C）烤 25 分钟。",
               "放凉后脱模。"
@@ -260,7 +260,7 @@
             "items": [
               "不放任何调料。",
               "如果要检查，熟透的中心不再是粉红色，内部到 160°F（71°C）。",
-              "牛肉能提供铁和锌，一岁左右正需要；胡萝卜有维生素 A。",
+              "牛肉能提供铁和锌，一岁左右正需要；蔬菜可以经常换着用。",
               "冰箱可以放 3 天，冷冻大约 1 个月。再加热时要热到冒蒸汽（165°F / 74°C）。"
             ]
           }
