@@ -273,78 +273,50 @@
       "file": "recipes/tofu-chicken-sticks.html",
       "en": {
         "title": "Tofu Chicken",
-        "tagline": "Soft tofu and chicken bites blended with any one vegetable, baked in a muffin mold, then cooled and frozen. No seasonings.",
-        "intro": "A soft baked bite for Xyla at about 13 months. This is a simplified oven version of the Xiaohongshu note 宝宝辅食|宝宝版豆腐鸡肉棒 by 大丸子 (http://xhslink.com/o/3Gc2zJVYX3e). The original is pan-fried, served on skewers, and uses soy sauce and onion. This version uses no seasonings and no onion, blends everything together, and is baked in a mold.",
+        "tagline": "Tofu, chicken, and any one vegetable blended into a paste and baked in a mold into soft bites.",
+        "intro": "A soft baked bite for Xyla at about 13 months. This is a simplified oven version of the Xiaohongshu note 宝宝辅食|宝宝版豆腐鸡肉棒 by 大丸子 (http://xhslink.com/o/3Gc2zJVYX3e).",
         "sections": [
           {
             "title": "Ingredients (one small batch)",
             "items": [
-              "Firm tofu (老豆腐) 95 g",
-              "Chicken breast 200 g (chicken thigh is also fine)",
-              "Any one vegetable, a small handful (for example broccoli, carrot, spinach, or zucchini)",
-              "15 g starch (cornstarch or potato starch), used as a binder, not a seasoning",
-              "A little oil to lightly grease the mold"
-            ],
-            "text": "No seasonings. Do not add soy sauce, oyster sauce, or salt. Hard vegetables like carrot can be steamed or blanched first, or grated, so they blend more easily."
+              "Soft tofu 1/3 pack",
+              "Chicken 1 pack",
+              "Any one vegetable",
+              "15 g starch"
+            ]
           },
           {
             "title": "Method",
             "steps": [
-              "Trim the fat and membrane off the chicken and cut it into pieces. Put the chicken, firm tofu, the vegetable, and the starch into a blender or food processor together, and blend into a paste.",
-              "Lightly oil a silicone muffin mold, or another small mold of a similar size. Fill the mold with the paste.",
+              "Blend the chicken, tofu, vegetable, and starch together into a paste.",
+              "Fill a lightly oiled silicone mold.",
               "Bake at 375°F (about 190°C) for 25 minutes.",
-              "Let them cool, then freeze in a sealed bag or container."
-            ]
-          },
-          {
-            "title": "Baby tips",
-            "kind": "tips",
-            "items": [
-              "No seasonings: no soy sauce, no oyster sauce, and no salt. The starch is only a binder, to help the mix hold together.",
-              "Use any one vegetable, a small handful. Hard vegetables like carrot can be steamed or blanched first, or grated.",
-              "If you check, a cooked center is no longer pink and reaches 165°F (74°C).",
-              "When serving, reheat until hot, then cut into pieces she can hold.",
-              "This recipe has soy (from the tofu).",
-              "Don't keep them frozen too long. USDA says frozen leftovers stay safe and are best quality within about 3 to 4 months. Reheat until steaming hot (165°F / 74°C)."
+              "Let them cool, then take them out of the mold."
             ]
           }
         ]
       },
       "zh": {
         "title": "豆腐鸡肉",
-        "tagline": "豆腐、鸡肉和任意一种蔬菜一起打碎，放进模具烤成软软的小饼，晾凉后冷冻。不加任何调料。",
-        "intro": "给大约 13 个月的宝宝吃的软饼。这是从大丸子的小红书笔记「宝宝辅食|宝宝版豆腐鸡肉棒」简化来的烤箱版（http://xhslink.com/o/3Gc2zJVYX3e）。原做法是煎的，穿竹签，还放了酱油和洋葱。这版不加任何调料，也不放洋葱，所有材料一起打碎，放进模具用烤箱烤。",
+        "tagline": "豆腐、鸡肉和任意一种蔬菜一起打成泥，放进模具烤成软软的小饼。",
+        "intro": "给大约 13 个月的宝宝吃的软饼。这是从大丸子的小红书笔记「宝宝辅食|宝宝版豆腐鸡肉棒」简化来的烤箱版（http://xhslink.com/o/3Gc2zJVYX3e）。",
         "sections": [
           {
             "title": "用料（一小份）",
             "items": [
-              "老豆腐 95 克",
-              "鸡胸肉 200 克（鸡腿肉也可以）",
-              "任意一种蔬菜一小把（比如西兰花、胡萝卜、菠菜或西葫芦）",
-              "淀粉 15 克（玉米淀粉或土豆淀粉都可以），用来帮助定型，不是调料",
-              "少许油，用来给模具刷一层薄油"
-            ],
-            "text": "不加任何调料。不要放酱油、蚝油或盐。比较硬的蔬菜，比如胡萝卜，可以先蒸或焯一下，或擦成丝，这样更容易打碎。"
+              "嫩豆腐 1/3 盒",
+              "鸡肉 一盒",
+              "任意一种蔬菜",
+              "淀粉 15 克"
+            ]
           },
           {
             "title": "做法",
             "steps": [
-              "鸡胸肉去掉肥肉和筋膜，切成块。把鸡肉、老豆腐、蔬菜和淀粉一起放进搅拌机或料理机，打成泥。",
-              "硅胶玛芬模具（或差不多大小的小模具）刷一层薄油，把泥填进去。",
+              "鸡肉、豆腐、蔬菜、淀粉一起打成泥。",
+              "填进刷了油的硅胶模具。",
               "烤箱 375°F（约 190°C）烤 25 分钟。",
-              "晾凉后，装进密封袋或密封盒冷冻。"
-            ]
-          },
-          {
-            "title": "给宝宝吃的小提示",
-            "kind": "tips",
-            "items": [
-              "不加任何调料：不要放酱油、蚝油或盐。淀粉只是帮助定型，不是调料。",
-              "用任意一种蔬菜，一小把就够。比较硬的蔬菜，比如胡萝卜，可以先蒸或焯一下，或擦成丝。",
-              "如果要检查，熟透的中心不再是粉红色，内部到 165°F（74°C）。",
-              "吃的时候热透，再切成她能握住的小块。",
-              "这道菜含大豆（来自豆腐）。",
-              "不要冻太久。美国农业部（USDA）说，冷冻剩菜一直是安全的，品质最好在大约 3 到 4 个月之内吃完。再加热时要热到冒蒸汽（165°F / 74°C）。"
+              "放凉后脱模。"
             ]
           }
         ]
