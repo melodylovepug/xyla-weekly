@@ -416,6 +416,57 @@
           }
         ]
       }
+    },
+    {
+      "id": "egg-cheese-mini-bites",
+      "emoji": "🥚",
+      "file": "recipes/egg-cheese-mini-bites.html",
+      "en": {
+        "title": "Egg & Cheese Mini Bites",
+        "tagline": "Egg and baby mozzarella baked in a mini muffin mold.",
+        "intro": "Small egg and cheese bites for Xyla at about 13 months, made with just egg and baby mozzarella.",
+        "sections": [
+          {
+            "title": "Ingredients",
+            "items": [
+              "Egg",
+              "Baby mozzarella cheese"
+            ]
+          },
+          {
+            "title": "Method",
+            "steps": [
+              "Beat the egg and stir in the mozzarella.",
+              "Lightly oil a mini muffin mold (or use a silicone one) and fill each cup about four-fifths full.",
+              "Bake at 325°F for 12–15 minutes. Check at 12 minutes; they are done when the centers are set, don't jiggle, and are fully cooked.",
+              "Let them cool, then take them out of the mold."
+            ]
+          }
+        ]
+      },
+      "zh": {
+        "title": "鸡蛋芝士小杯",
+        "tagline": "鸡蛋和宝宝马苏里拉芝士，放进迷你松饼模具烤成小杯。",
+        "intro": "给大约 13 个月的 Xyla 做的鸡蛋芝士小杯，只用鸡蛋和宝宝马苏里拉芝士。",
+        "sections": [
+          {
+            "title": "用料",
+            "items": [
+              "鸡蛋",
+              "宝宝马苏里拉芝士"
+            ]
+          },
+          {
+            "title": "做法",
+            "steps": [
+              "鸡蛋打散，拌入马苏里拉芝士。",
+              "迷你松饼模具刷油（或用硅胶模具），倒入约八分满。",
+              "325°F 烤 12–15 分钟，12 分钟时看一下，中间凝固不晃、完全熟透即可。",
+              "放凉后脱模。"
+            ]
+          }
+        ]
+      }
     }
   ]
 }
